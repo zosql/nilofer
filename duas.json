@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "entries": [
     {
       "id": "17-24-dua",
@@ -767,7 +767,13 @@
           "title": "दर्द और भय से अल्लाह की पनाह",
           "meaning": "मैं अल्लाह और उसकी क़ुदरत की पनाह माँगता हूँ उस बुराई से जिसे मैं महसूस करता हूँ और जिससे मुझे डर है।"
         }
-      }
+      },
+      "situations": [
+        {
+          "id": "pain",
+          "order": 1
+        }
+      ]
     },
     {
       "id": "other-return-from-journey",
@@ -821,7 +827,13 @@
           "title": "यात्रा से लौटते समय शुक्र",
           "meaning": "अल्लाह के सिवा कोई इबादत के लायक़ नहीं। वह अकेला है, उसका कोई साझी नहीं। बादशाही और प्रशंसा उसी की है और वह हर चीज़ पर क़ादिर है। हम लौटने वाले, तौबा करने वाले, इबादत और सज्दा करने वाले और अपने रब की प्रशंसा करने वाले हैं। अल्लाह ने अपना वादा पूरा किया, अपने बंदे की मदद की और अकेले ही विरोधी दलों को हराया।"
         }
-      }
+      },
+      "situations": [
+        {
+          "id": "return-travel",
+          "order": 1
+        }
+      ]
     },
     {
       "id": "other-health-hearing-vision",
@@ -1160,7 +1172,13 @@
           "title": "इस्लाम की फ़ितरत पर सुबह",
           "meaning": "हमने इस्लाम की फ़ितरत, इख़्लास के कलिमे, अपने नबी मुहम्मद के दीन और अपने पूर्वज इब्राहीम की मिल्लत पर सुबह की। वे एक अल्लाह की ओर झुके हुए, उसके आज्ञाकारी थे और मुशरिकों में से नहीं थे।"
         }
-      }
+      },
+      "situations": [
+        {
+          "id": "morning",
+          "order": 1
+        }
+      ]
     },
     {
       "id": "other-beneficial-knowledge-rizq-deeds",
@@ -1219,6 +1237,212 @@
           "meaning": "ऐ अल्लाह! मैं तुझसे लाभदायक ज्ञान, पाकीज़ा रोज़ी और क़बूल होने वाला अमल माँगता हूँ।"
         }
       }
+    },
+    {
+      "id": "other-iftar-fasting",
+      "title": "Breaking the fast with Allah's provision",
+      "arabic": "اللَّهُمَّ لَكَ صُمْنَا وَبِكَ آمَنَّا وَعَلَى رِزْقِكَ أَفْطَرْنَا",
+      "transliteration": "Allahumma laka sumna, wa bika amanna, wa 'ala rizqika aftarna.",
+      "transliterationGu": "અલ્લાહુમ્મ લક સુમ્ના, વ બિક આમન્ના, વ અલા રિઝ્કિક અફ્તરના.",
+      "meaning": "O Allah, for You we fasted, in You we believed, and with Your provision we broke our fast.",
+      "topics": [
+        "Fasting",
+        "Ramadan",
+        "Rizq",
+        "Gratitude",
+        "Faith"
+      ],
+      "aliases": [
+        "Allahumma, laka sumnaa, wabika aamanna, wa 'ala rizqika aftarnaa",
+        "allahumma laka sumna",
+        "wabika aamanna",
+        "ala rizqika aftarna",
+        "iftar dua",
+        "અલ્લાહુમ્મ લક સુમ્ના"
+      ],
+      "localized": {
+        "gu": {
+          "title": "અલ્લાહના રિઝકથી રોઝો ખોલવો",
+          "meaning": "હે અલ્લાહ! અમે તમારા માટે રોઝો રાખ્યો, તમારા પર ઈમાન લાવ્યા અને તમારા આપેલા રિઝકથી રોઝો ખોલ્યો."
+        },
+        "ur": {
+          "title": "اللہ کے رزق سے افطار",
+          "meaning": "اے اللہ! ہم نے تیرے لیے روزہ رکھا، تجھ پر ایمان لائے اور تیرے رزق سے افطار کیا۔"
+        },
+        "ar": {
+          "title": "الإفطار برزق الله",
+          "meaning": "يا الله، صمنا لأجلك وآمنا بك وأفطرنا بما رزقتنا."
+        },
+        "hi": {
+          "title": "अल्लाह के रिज़्क़ से रोज़ा खोलना",
+          "meaning": "ऐ अल्लाह! हमने तेरे लिए रोज़ा रखा, तुझ पर ईमान लाए और तेरे दिए रिज़्क़ से रोज़ा खोला।"
+        }
+      },
+      "situations": [
+        {
+          "id": "iftar",
+          "order": 1
+        }
+      ],
+      "transcriptionNote": {
+        "en": "The supplied phrase “Wataqqabbal min az” is unclear. It is not included in the recitation text pending confirmation.",
+        "gu": "આપેલા “Wataqqabbal min az” શબ્દો અસ્પષ્ટ છે. ખાતરી થાય ત્યાં સુધી તે દુઆના લખાણમાં ઉમેર્યા નથી.",
+        "ur": "دیے گئے الفاظ “Wataqqabbal min az” واضح نہیں ہیں۔ تصدیق تک انہیں دعا کے متن میں شامل نہیں کیا گیا۔",
+        "ar": "العبارة المنقولة «Wataqqabbal min az» غير واضحة، ولم تُدرج في نص الدعاء حتى يتأكد لفظها.",
+        "hi": "दिए गए शब्द “Wataqqabbal min az” स्पष्ट नहीं हैं। पुष्टि तक उन्हें दुआ के पाठ में नहीं जोड़ा गया है।"
+      },
+      "sourceStatus": "transcribed-from-user",
+      "category": "other",
+      "kind": "supplication",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "source": null,
+      "resources": [],
+      "page": null
+    },
+    {
+      "id": "other-iftar-thirst-gone",
+      "title": "Thirst has gone and reward is established",
+      "arabic": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ تَعَالَى",
+      "transliteration": "Dhahaba az-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allahu ta'ala.",
+      "transliterationGu": "ઝહબઝ્ઝમઉ વબ્તલ્લતિલ્ ઉરૂકુ વ સબતલ્ અજ્રુ ઇન્ શા અલ્લાહુ તઆલા.",
+      "meaning": "The thirst has gone, the veins are moistened, and the reward is established, if Allah the Exalted wills.",
+      "topics": [
+        "Fasting",
+        "Ramadan",
+        "Gratitude",
+        "Reward"
+      ],
+      "aliases": [
+        "Dhahaba al-ẓama'u wa-btallati al-'urūq wa thabata al-ajru in shā'-Allāh wa taala",
+        "dhahaba al zama",
+        "dhahabaz zama",
+        "wabtallatil urooq",
+        "thabatal ajru",
+        "ઝહબઝ્ઝમઉ"
+      ],
+      "localized": {
+        "gu": {
+          "title": "તરસ બુઝાઈ અને સવાબ મળ્યો",
+          "meaning": "તરસ દૂર થઈ, નસોમાં ભીનાશ આવી અને જો મહાન અલ્લાહ ઇચ્છે તો સવાબ નિશ્ચિત થયો."
+        },
+        "ur": {
+          "title": "پیاس بجھ گئی اور اجر ثابت ہوا",
+          "meaning": "پیاس ختم ہوئی، رگیں تر ہو گئیں اور اگر اللہ تعالیٰ چاہے تو اجر ثابت ہو گیا۔"
+        },
+        "ar": {
+          "title": "ذهاب الظمأ وثبوت الأجر",
+          "meaning": "زال العطش وارتوت العروق وثبت الثواب إن شاء الله تعالى."
+        },
+        "hi": {
+          "title": "प्यास बुझ गई और अज्र साबित हुआ",
+          "meaning": "प्यास दूर हो गई, रगें तर हो गईं और अगर अल्लाह चाहे तो अज्र निश्चित हो गया।"
+        }
+      },
+      "situations": [
+        {
+          "id": "iftar",
+          "order": 2
+        }
+      ],
+      "transcriptionNote": {
+        "en": "The supplied ending “in shā'-Allāh wa taala” has been rendered as in shā' Allāhu taʿālā (if Allah, the Exalted, wills); the standalone honorific was normalized.",
+        "gu": "આપેલા અંતિમ શબ્દોને ઇન શા અલ્લાહુ તઆલા તરીકે લખ્યા છે (જો મહાન અલ્લાહ ઇચ્છે).",
+        "ur": "دیے گئے آخری الفاظ کو ان شاء اللہ تعالیٰ (اگر اللہ تعالیٰ چاہے) کے طور پر لکھا گیا ہے۔",
+        "ar": "كُتبت الخاتمة بصيغة «إن شاء الله تعالى» لتوضيح اللفظ المنقول.",
+        "hi": "दिए गए अंतिम शब्दों को इंशा अल्लाहु तआला (अगर अल्लाह चाहे) के रूप में लिखा गया है।"
+      },
+      "sourceStatus": "transcribed-from-user",
+      "category": "other",
+      "kind": "supplication",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "source": null,
+      "resources": [],
+      "page": null
+    },
+    {
+      "id": "other-after-salah-forgiveness-wellbeing",
+      "title": "After salah: forgiveness, goodness and well-being",
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ، تَوَكَّلْتُ وَإِلَيْكَ أُنِيبُ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ كُلِّ خَيْرٍ أَحَاطَ بِهِ عِلْمُكَ، وَأَعُوذُ بِكَ مِنْ كُلِّ شَرٍّ أَحَاطَ بِهِ عِلْمُكَ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ عَافِيَتَكَ فِي أُمُورِي كُلِّهَا، وَأَسْتَعِيذُ بِكَ مِنْ خِزْيِ الدُّنْيَا وَمِنْ عَذَابِ الْآخِرَةِ، إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "transliteration": "Allahummaghfir li ma qaddamtu wa ma akhkhartu wa ma asrartu wa ma a'lantu wa ma anta a'lamu bihi minni, antal-muqaddimu wa antal-mu'akhkhiru, la ilaha illa anta, tawakkaltu wa ilayka unib.\nAllahumma inni as'aluka min kulli khayrin ahata bihi 'ilmuka, wa a'udhu bika min kulli sharrin ahata bihi 'ilmuka.\nAllahumma inni as'aluka 'afiyataka fi umuri kulliha, wa asta'idhu bika min khizyid-dunya wa min 'adhabil-akhirati, innaka 'ala kulli shay'in qadir.",
+      "transliterationGu": "અલ્લાહુમ્મગ્ફિર્ લી મા કદમ્તુ વ મા અખ્ખર્તુ વ મા અસ્રર્તુ વ મા અઅલન્તુ વ મા અન્ત અઅલમુ બિહી મિન્ની, અન્તલ્ મુકદ્દિમુ વ અન્તલ્ મુઅખ્ખિરુ, લા ઇલાહ ઇલ્લા અન્ત, તવક્કલ્તુ વ ઇલય્ક ઉનીબ.\nઅલ્લાહુમ્મ ઇન્ની અસ્અલુક મિન્ કુલ્લિ ખય્રિન્ અહાત બિહી ઇલ્મુક, વ અઊઝુ બિક મિન્ કુલ્લિ શર્રિન્ અહાત બિહી ઇલ્મુક.\nઅલ્લાહુમ્મ ઇન્ની અસ્અલુક આફિયતક ફી ઉમૂરી કુલ્લિહા, વ અસ્તઈઝુ બિક મિન્ ખિઝ્યિદ્દુન્યા વ મિન્ અઝાબિલ્ આખિરતિ, ઇન્નક અલા કુલ્લિ શય્ઇન્ કદીર.",
+      "meaning": "O Allah, forgive me for what I have done before and what I have left until later, what I concealed and what I made public, and what You know better than I do. You are the One who brings forward and the One who delays. There is no deity worthy of worship except You. I have placed my trust in You, and to You I turn. O Allah, I ask You for every good that Your knowledge encompasses, and I seek refuge in You from every evil that Your knowledge encompasses. O Allah, I ask You for well-being from You in all my affairs, and I seek refuge in You from disgrace in this world and the punishment of the Hereafter. Indeed, You have power over everything.",
+      "topics": [
+        "Salah",
+        "Forgiveness",
+        "Repentance",
+        "Tawakkul",
+        "Goodness",
+        "Protection",
+        "Health",
+        "Seeking refuge in Allah",
+        "Dunya",
+        "Akhirah"
+      ],
+      "aliases": [
+        "Allāhumma ighfir lī mā qaddamtu wa-mā akhhartu wa-mā asrartu wa-mā a'lantu",
+        "allahumma ighfir li ma qaddamtu",
+        "wama anta alamu bihiminni",
+        "ant al muqaddimu wa anta al muakhkhiru",
+        "tawakalltu wa ilaika unneeb",
+        "allahumma inni asalokal min kulli khayrin ahatabihi ilmuk",
+        "wazuzobika min kulli shariin",
+        "aafiyatika fee ummuri kullihaa",
+        "waastaizubika min khizzidunniya",
+        "after every prayer salaam",
+        "except asr namaazes",
+        "raise hands",
+        "અલ્લાહુમ્મગ્ફિર્ લી મા કદમ્તુ"
+      ],
+      "localized": {
+        "gu": {
+          "title": "નમાઝ પછી માફી, ભલાઈ અને આફિયત",
+          "meaning": "હે અલ્લાહ! મેં અગાઉ કરેલું અને પાછળ રાખેલું, છુપાવેલું અને જાહેર કરેલું તથા જે તમે મારાથી વધુ જાણો છો, તે બધું માફ કરો. તમે આગળ લાવનાર અને પાછળ રાખનાર છો. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી. મેં તમારા પર ભરોસો રાખ્યો અને તમારી તરફ પાછો વળું છું. હે અલ્લાહ! તમારા જ્ઞાનમાં સમાવિષ્ટ દરેક ભલાઈ માગું છું અને દરેક બુરાઈથી તમારી પનાહ માગું છું. હે અલ્લાહ! મારા બધા કાર્યોમાં તમારી તરફથી આફિયત માગું છું અને દુનિયાની બદનામી તથા આખિરતની સજાથી તમારી પનાહ માગું છું. ખરેખર તમે દરેક વસ્તુ પર શક્તિમાન છો."
+        },
+        "ur": {
+          "title": "نماز کے بعد مغفرت، خیر اور عافیت",
+          "meaning": "اے اللہ! میرے اگلے پچھلے، پوشیدہ اور ظاہر اعمال کو اور ان باتوں کو جنہیں تو مجھ سے زیادہ جانتا ہے، معاف فرما۔ تو ہی آگے کرنے والا اور پیچھے کرنے والا ہے۔ تیرے سوا کوئی معبود نہیں۔ میں نے تجھ پر بھروسا کیا اور تیری طرف رجوع کرتا ہوں۔ اے اللہ! میں تجھ سے ہر اس خیر کا سوال کرتا ہوں جسے تیرا علم محیط ہے، اور ہر اس شر سے تیری پناہ مانگتا ہوں جسے تیرا علم محیط ہے۔ اے اللہ! اپنے تمام امور میں تیری عطا کردہ عافیت مانگتا ہوں اور دنیا کی رسوائی اور آخرت کے عذاب سے تیری پناہ مانگتا ہوں۔ بے شک تو ہر چیز پر قادر ہے۔"
+        },
+        "ar": {
+          "title": "بعد الصلاة: المغفرة والخير والعافية",
+          "meaning": "يا الله، اغفر لي ما سبق مني وما أخرت، وما أخفيت وما أظهرت، وما تعلمه عني أكثر مني. أنت الذي تقدّم وتؤخّر، لا معبود بحق إلا أنت، عليك اعتمدت وإليك أرجع. أسألك كل خير يعلمه علمك المحيط وأستجير بك من كل شر يعلمه علمك المحيط. وأسألك العافية في جميع شؤوني والحماية من ذل الدنيا وعذاب الآخرة، فأنت قادر على كل شيء."
+        },
+        "hi": {
+          "title": "नमाज़ के बाद माफ़ी, भलाई और आफ़ियत",
+          "meaning": "ऐ अल्लाह! जो मैंने पहले किया और पीछे रखा, जो छिपाया और ज़ाहिर किया, और जिसे तू मुझसे अधिक जानता है, उसे माफ़ कर। तू ही आगे करने वाला और पीछे करने वाला है। तेरे सिवा कोई इबादत के लायक़ नहीं। मैंने तुझ पर भरोसा किया और तेरी ओर लौटता हूँ। ऐ अल्लाह! मैं तुझसे हर उस भलाई का सवाल करता हूँ जिसे तेरा ज्ञान घेरे हुए है, और हर उस बुराई से तेरी पनाह माँगता हूँ जिसे तेरा ज्ञान घेरे हुए है। ऐ अल्लाह! अपने सभी मामलों में तेरी दी हुई आफ़ियत माँगता हूँ और दुनिया की रुसवाई और आख़िरत के अज़ाब से तेरी पनाह माँगता हूँ। बेशक तू हर चीज़ पर क़ादिर है।"
+        }
+      },
+      "situations": [
+        {
+          "id": "after-salah",
+          "order": 1
+        }
+      ],
+      "transcriptionNote": {
+        "en": "Personal recitation routine: after the concluding salaam, raise hands and recite after prayers except Asr. This timing is a supplied preference, not a claim of a universal prescription. Arabic reconstructed from the supplied transliteration; review before relying on exact wording.",
+        "gu": "વ્યક્તિગત રીત: નમાઝના અંતિમ સલામ પછી હાથ ઊંચા કરીને પઢો, અસ્ર સિવાય. આ આપેલી વ્યક્તિગત રીત છે, સર્વ માટે ફરજિયાત નિયમ નથી. અરબી લખાણ આપેલા ઉચ્ચાર પરથી તૈયાર કર્યું છે; ચોક્કસ શબ્દો તપાસો.",
+        "ur": "ذاتی معمول: نماز کے آخری سلام کے بعد ہاتھ اٹھا کر پڑھیں، عصر کے سوا۔ یہ بتایا گیا ذاتی معمول ہے، عمومی شرعی حکم کا دعویٰ نہیں۔ عربی متن دیے گئے تلفظ سے بنایا گیا ہے؛ اصل الفاظ کی تصدیق کر لیں۔",
+        "ar": "عادة شخصية منقولة: بعد السلام من الصلاة تُرفع اليدان ويُقرأ الدعاء إلا بعد العصر. لا يُقصد بذلك تقرير حكم عام. أُعيدت كتابة العربية من النقل الصوتي، ويُرجى مراجعة دقة الألفاظ.",
+        "hi": "व्यक्तिगत तरीका: नमाज़ के अंतिम सलाम के बाद हाथ उठाकर पढ़ें, अस्र के सिवा। यह बताया गया निजी तरीका है, सार्वभौमिक धार्मिक नियम का दावा नहीं। अरबी पाठ दिए गए उच्चारण से बनाया गया है; सही शब्दों की पुष्टि करें।"
+      },
+      "sourceStatus": "transcribed-from-user",
+      "category": "other",
+      "kind": "supplication",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "source": null,
+      "resources": [],
+      "page": null
     }
   ],
   "topics": [],
@@ -1227,5 +1451,110 @@
   "categories": [
     "quran",
     "other"
+  ],
+  "situations": [
+    {
+      "id": "iftar",
+      "label": "Breaking the fast (Iftar)",
+      "group": "Ramadan",
+      "order": 10,
+      "localized": {
+        "gu": "રોઝો ખોલતી વખતે (ઇફ્તાર)",
+        "ur": "روزہ کھولتے وقت (افطار)",
+        "ar": "عند الإفطار",
+        "hi": "रोज़ा खोलते समय (इफ़्तार)"
+      },
+      "aliases": [
+        "iftar",
+        "iftaar",
+        "breaking fast",
+        "ramadan",
+        "roza kholna",
+        "રોઝો ખોલવો",
+        "રમઝાન",
+        "افطار",
+        "रोज़ा खोलना"
+      ]
+    },
+    {
+      "id": "after-salah",
+      "label": "After salah and salaam (except Asr in this routine)",
+      "group": "Salah",
+      "order": 20,
+      "localized": {
+        "gu": "નમાઝના સલામ પછી (અસ્ર સિવાય)",
+        "ur": "نماز کے سلام کے بعد (عصر کے سوا)",
+        "ar": "بعد السلام من الصلاة (عدا العصر في هذا الروتين)",
+        "hi": "नमाज़ के सलाम के बाद (अस्र के सिवा)"
+      },
+      "aliases": [
+        "after prayer",
+        "after salah",
+        "after salaam",
+        "after namaz",
+        "namaz ke baad",
+        "નમાઝ પછી",
+        "نماز کے بعد",
+        "नमाज़ के बाद"
+      ]
+    },
+    {
+      "id": "morning",
+      "label": "Morning",
+      "group": "Daily remembrance",
+      "order": 30,
+      "localized": {
+        "gu": "સવારે",
+        "ur": "صبح کے وقت",
+        "ar": "في الصباح",
+        "hi": "सुबह"
+      },
+      "aliases": [
+        "morning",
+        "subah",
+        "સવાર",
+        "صبح",
+        "सुबह"
+      ]
+    },
+    {
+      "id": "return-travel",
+      "label": "Returning from a journey",
+      "group": "Travel",
+      "order": 40,
+      "localized": {
+        "gu": "મુસાફરીથી પાછા ફરતાં",
+        "ur": "سفر سے واپس آتے وقت",
+        "ar": "عند العودة من السفر",
+        "hi": "यात्रा से लौटते समय"
+      },
+      "aliases": [
+        "travel return",
+        "return from journey",
+        "safar",
+        "મુસાફરી",
+        "سفر",
+        "यात्रा"
+      ]
+    },
+    {
+      "id": "pain",
+      "label": "When experiencing pain",
+      "group": "Health",
+      "order": 50,
+      "localized": {
+        "gu": "દર્દ થાય ત્યારે",
+        "ur": "درد کے وقت",
+        "ar": "عند الشعور بالألم",
+        "hi": "दर्द होने पर"
+      },
+      "aliases": [
+        "pain",
+        "dard",
+        "દર્દ",
+        "درد",
+        "दर्द"
+      ]
+    }
   ]
 }
