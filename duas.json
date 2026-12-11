@@ -1443,6 +1443,87 @@
       "source": null,
       "resources": [],
       "page": null
+    },
+    {
+      "id": "other-after-salah-sajda",
+      "category": "other",
+      "kind": "supplication",
+      "title": "Sajda after salah: prostration and blessings",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ.\nاللَّهُمَّ يَا مُعِزَّ كُلِّ ذَلِيلٍ، صَلِّ عَلَى مُحَمَّدٍ كَمَا أَنْتَ أَهْلُهُ وَهُمْ بِكَ أَهْلُهُ، صَلَوَاتُكَ عَلَيْهِمْ أَجْمَعِينَ.",
+      "transliteration": "Sajada wajhi lilladhi khalaqahu wa sawwarahu wa shaqqa sam'ahu wa basarahu.\nAllahumma ya mu'izza kulli dhalilin, salli 'ala Muhammadin kama anta ahluhu wa hum bika ahluhu, salawatuka 'alayhim ajma'in.",
+      "transliterationGu": "સજદ વજ્હી લિલ્લઝી ખલકહૂ વ સવ્વરહૂ વ શક્ક સમ્અહૂ વ બસરહૂ.\nઅલ્લાહુમ્મ યા મુઇઝ્ઝ કુલ્લિ ઝલીલિન્, સલ્લિ અલા મુહમ્મદિન્ કમા અન્ત અહ્લુહૂ વ હુમ્ બિક અહ્લુહૂ, સલવાતુક અલય્હિમ્ અજ્મઈન.",
+      "meaning": "My face has prostrated before the One who created and fashioned it, and gave it hearing and sight. O Allah, Giver of honour to every humbled one, send blessings upon Muhammad as befits You to bestow and as they are, through You, worthy of it. May Your blessings be upon them all.",
+      "topics": [
+        "Sajda",
+        "Salah",
+        "Gratitude",
+        "Submission",
+        "Humility",
+        "Worship",
+        "Salawat",
+        "Honour"
+      ],
+      "aliases": [
+        "sajada wajhi lilladhi khalaqahu wa sawwarahu wa shaqqa sam'ahu wa basarahu allahumma ya muiz kulli dhalilin salil ala muhammadin kama anta ahlahu wa hum Bika ahalahu salwatuka alaihim ajmaeen",
+        "sajada wajhi",
+        "lilladhi khalaqahu",
+        "ya muiz kulli dhalilin",
+        "kama anta ahlahu",
+        "wa hum bika ahlahu",
+        "salwatuka alaihim ajmaeen",
+        "sajda after prayer",
+        "sajda after namaz",
+        "sajda shukr",
+        "sajdah",
+        "સજદા",
+        "સજદો",
+        "સજદ વજ્હી",
+        "સલવાત",
+        "سجدہ",
+        "سجدہ شکر",
+        "صلوات",
+        "सज्दा"
+      ],
+      "source": null,
+      "sourceStatus": "transcribed-from-user",
+      "resources": [],
+      "page": null,
+      "situations": [
+        {
+          "id": "after-salah",
+          "order": 2
+        }
+      ],
+      "transcriptionNote": {
+        "en": "Personal routine: perform sajda after salah except Asr. Placed after the raised-hands dua as a provisional sequence. Arabic reconstructed from the supplied transliteration. The closing blessing, especially 'kama anta ahluhu wa hum bika ahluhu', is not independently verified; the plural pronouns are retained as supplied. The meaning of this section is tentative. No additional words have been inserted to resolve the plural reference. This is not a claim of a universal prescribed practice.",
+        "gu": "વ્યક્તિગત રીત: અસ્ર સિવાય નમાઝ પછી સજદો કરો. હાલ હાથ ઊંચા કરીને પઢાતી દુઆ પછી આ દુઆ રાખી છે. અરબી લખાણ આપેલા ઉચ્ચાર પરથી તૈયાર કર્યું છે. ખાસ કરીને અંતિમ સલવાતના શબ્દો અને તેનો અર્થ તપાસવાના બાકી છે. બહુવચન આપ્યા પ્રમાણે રાખ્યું છે. આ સર્વ માટે નક્કી કરેલો નિયમ નથી.",
+        "ur": "ذاتی معمول: عصر کے سوا نماز کے بعد سجدہ کریں۔ فی الحال اسے ہاتھ اٹھا کر پڑھی جانے والی دعا کے بعد رکھا ہے۔ عربی متن دیے گئے تلفظ سے تیار کیا ہے۔ آخری صلوات، خصوصاً مذکورہ فقرے کے الفاظ اور معنی کی تصدیق باقی ہے۔ جمع کے صیغے برقرار رکھے ہیں۔ یہ عمومی شرعی حکم کا دعویٰ نہیں۔",
+        "ar": "عادة شخصية: السجود بعد الصلاة إلا العصر. وُضع هذا الدعاء مؤقتًا بعد دعاء رفع اليدين. أُعيدت كتابة النص من النقل الصوتي؛ لم تُتحقق خاتمة الصلاة على النبي ولا دلالة الضمائر على وجه مستقل، ومعناها تقريبي. حُفظت ضمائر الجمع كما نُقلت، ولا يُقصد تقرير حكم عام.",
+        "hi": "व्यक्तिगत तरीका: अस्र के सिवा नमाज़ के बाद सज्दा करें। फ़िलहाल इसे हाथ उठाकर पढ़ी जाने वाली दुआ के बाद रखा है। अरबी पाठ दिए गए उच्चारण से बनाया गया है। अंतिम सलवात के शब्दों और अर्थ की पुष्टि बाकी है। बहुवचन वैसे ही रखा है। यह सार्वभौमिक धार्मिक नियम का दावा नहीं।"
+      },
+      "localized": {
+        "gu": {
+          "title": "નમાઝ પછી સજદો અને સલવાત",
+          "meaning": "મારું મુખ તેમને સજદો કરે છે જેમણે તેને બનાવ્યું, તેનો આકાર આપ્યો અને તેને સાંભળવાની તથા જોવાની શક્તિ આપી. હે અલ્લાહ! દરેક અપમાનિતને ઇઝ્ઝત આપનાર, મુહમ્મદ પર એવી સલવાત મોકલો જે તમને શોભે અને જેના તેઓ તમારા દ્વારા હકદાર છે. તમારા આશીર્વાદ તેમના સૌ પર હોય. (અંતિમ ભાગનો અર્થ પ્રાથમિક છે.)"
+        },
+        "ur": {
+          "title": "نماز کے بعد سجدہ اور صلوات",
+          "meaning": "میرے چہرے نے اس ذات کے لیے سجدہ کیا جس نے اسے پیدا کیا، صورت عطا کی اور سماعت و بصارت عطا فرمائی۔ اے اللہ! ہر ذلیل کو عزت دینے والے، محمد پر ایسی رحمتیں نازل فرما جیسی تجھے زیبا ہیں اور جن کے وہ تیری عطا سے اہل ہیں۔ تیری رحمتیں ان سب پر ہوں۔ (آخری حصے کا معنی ابتدائی ہے۔)"
+        },
+        "ar": {
+          "title": "السجود بعد الصلاة والصلاة على النبي",
+          "meaning": "سجد وجهي لخالقه ومصوّره وواهب سمعه وبصره. يا الله، يا من يعزّ كل ذليل، صلّ على محمد بما يليق بك وبما هم أهل له بفضلك، واجعل صلواتك عليهم جميعًا. (شرح الخاتمة تقريبي ريثما تُراجع الألفاظ.)"
+        },
+        "hi": {
+          "title": "नमाज़ के बाद सज्दा और सलवात",
+          "meaning": "मेरे चेहरे ने उस ज़ात को सज्दा किया जिसने उसे पैदा किया, रूप दिया और सुनने व देखने की शक्ति दी। ऐ अल्लाह! हर अपमानित को इज़्ज़त देने वाले, मुहम्मद पर ऐसी रहमत भेज जो तुझे शोभा दे और जिसके वे तेरी कृपा से हक़दार हैं। तेरी रहमतें उन सब पर हों। (अंतिम भाग का अर्थ प्रारंभिक है।)"
+        }
+      }
     }
   ],
   "topics": [],
