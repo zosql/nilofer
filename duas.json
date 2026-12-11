@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "entries": [
     {
       "id": "17-24-dua",
@@ -51,7 +51,8 @@
           "meaning": "ऐ मेरे रब! उन दोनों पर दया कर, जैसे उन्होंने बचपन में मुझे पाला।"
         }
       },
-      "transliterationGu": "રબ્બિર્ હમ્હુમા કમા રબ્બયાની સગીરા."
+      "transliterationGu": "રબ્બિર્ હમ્હુમા કમા રબ્બયાની સગીરા.",
+      "category": "quran"
     },
     {
       "id": "20-114-dua",
@@ -101,7 +102,8 @@
           "meaning": "ऐ मेरे रब! मेरा ज्ञान बढ़ा।"
         }
       },
-      "transliterationGu": "રબ્બિ ઝિદ્ની ઇલ્મા."
+      "transliterationGu": "રબ્બિ ઝિદ્ની ઇલ્મા.",
+      "category": "quran"
     },
     {
       "id": "28-24-dua",
@@ -158,7 +160,8 @@
         }
       },
       "transliterationGu": "રબ્બિ ઇન્ની લિમા અન્ઝલ્ત ઇલય્ય મિન્ ખય્રિન્ ફકીર.",
-      "prophet": "Musa"
+      "prophet": "Musa",
+      "category": "quran"
     },
     {
       "id": "25-74-dua",
@@ -216,7 +219,8 @@
           "meaning": "ऐ हमारे रब! हमारे जीवनसाथियों और संतानों को हमारी आँखों की ठंडक बना और हमें परहेज़गारों का आदर्श बना।"
         }
       },
-      "transliterationGu": "રબ્બના હબ્ લના મિન્ અઝ્વાજિના વ ઝુર્રિય્યાતિના કુર્રત અઅયુનિન્ વજ્અલ્ના લિલ્મુત્તકીન ઇમામા."
+      "transliterationGu": "રબ્બના હબ્ લના મિન્ અઝ્વાજિના વ ઝુર્રિય્યાતિના કુર્રત અઅયુનિન્ વજ્અલ્ના લિલ્મુત્તકીન ઇમામા.",
+      "category": "quran"
     },
     {
       "id": "2-201-dua",
@@ -268,7 +272,8 @@
           "meaning": "ऐ हमारे रब! हमें दुनिया में भलाई दे और आख़िरत में भी भलाई दे, और हमें आग के अज़ाब से बचा।"
         }
       },
-      "transliterationGu": "રબ્બના આતિના ફિદ્દુન્યા હસનતં વફિલ્ આખિરતિ હસનતં વકિના અઝાબન્નાર."
+      "transliterationGu": "રબ્બના આતિના ફિદ્દુન્યા હસનતં વફિલ્ આખિરતિ હસનતં વકિના અઝાબન્નાર.",
+      "category": "quran"
     },
     {
       "id": "12-101-dua",
@@ -326,7 +331,8 @@
         }
       },
       "prophet": "Yusuf",
-      "textNote": "The exact continuous excerpt begins with Tawaffani. Rabbi occurs earlier in the ayah, not immediately before this excerpt."
+      "textNote": "The exact continuous excerpt begins with Tawaffani. Rabbi occurs earlier in the ayah, not immediately before this excerpt.",
+      "category": "quran"
     },
     {
       "id": "21-83-dua",
@@ -388,7 +394,8 @@
           "meaning": "मुझे तकलीफ़ पहुँची है और तू रहम करने वालों में सबसे बढ़कर रहम करने वाला है।"
         }
       },
-      "prophet": "Ayyub"
+      "prophet": "Ayyub",
+      "category": "quran"
     },
     {
       "id": "3-173-dua",
@@ -445,7 +452,8 @@
           "meaning": "अल्लाह हमारे लिए काफ़ी है और वह सबसे अच्छा कारसाज़ है।"
         }
       },
-      "kind": "declaration"
+      "kind": "declaration",
+      "category": "quran"
     },
     {
       "id": "14-40-dua",
@@ -504,7 +512,8 @@
           "meaning": "ऐ मेरे रब! मुझे नमाज़ क़ायम करने वाला बना और मेरी संतान में से भी। ऐ हमारे रब! मेरी दुआ क़बूल कर।"
         }
       },
-      "prophet": "Ibrahim"
+      "prophet": "Ibrahim",
+      "category": "quran"
     },
     {
       "id": "20-25-28-dua",
@@ -568,7 +577,8 @@
           "meaning": "ऐ मेरे रब! मेरा सीना खोल दे, मेरा काम आसान कर दे और मेरी ज़बान की गिरह खोल दे ताकि लोग मेरी बात समझें।"
         }
       },
-      "prophet": "Musa"
+      "prophet": "Musa",
+      "category": "quran"
     },
     {
       "id": "21-87-dua",
@@ -629,7 +639,8 @@
           "meaning": "तेरे सिवा कोई इबादत के लायक़ नहीं। तू पाक है। बेशक मैं ज़ुल्म करने वालों में था।"
         }
       },
-      "prophet": "Yunus"
+      "prophet": "Yunus",
+      "category": "quran"
     },
     {
       "id": "21-89-dua",
@@ -689,10 +700,81 @@
           "meaning": "ऐ मेरे रब! मुझे संतान के बिना अकेला न छोड़ और तू सबसे अच्छा वारिस है।"
         }
       },
-      "prophet": "Zakariyya"
+      "prophet": "Zakariyya",
+      "category": "quran"
+    },
+    {
+      "id": "other-refuge-from-pain",
+      "category": "other",
+      "kind": "supplication",
+      "title": "Seeking refuge from pain and feared harm",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": "A'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhiru.",
+      "transliterationGu": "અઊઝુ બિલ્લાહિ વ કુદ્રતિહી મિન્ શર્રિ મા અજિદુ વ ઉહાઝિરુ.",
+      "meaning": "I seek refuge in Allah and His power from the evil of what I experience and what I fear.",
+      "topics": [
+        "Pain",
+        "Illness",
+        "Healing",
+        "Protection",
+        "Fear",
+        "Seeking refuge in Allah"
+      ],
+      "aliases": [
+        "أعوذ بالله وقدرته من شر ما أجد وأحاذر",
+        "auzu billahi wa qudratihi",
+        "audhu billahi wa qudratihi",
+        "min sharri ma ajidu",
+        "aoodhu billahi wa qudratihi",
+        "uhaziru",
+        "pain relief",
+        "dard",
+        "bimari",
+        "દર્દ",
+        "દુખાવો",
+        "તકલીફ",
+        "અઊઝુ બિલ્લાહિ",
+        "અઉઝુ બિલ્લાહિ વ કુદરતિહી",
+        "મિન શર્રિ મા અજિદુ",
+        "درد",
+        "تکلیف",
+        "दर्द",
+        "तकलीफ़"
+      ],
+      "source": null,
+      "sourceStatus": "not-recorded",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "દર્દ અને ભયથી અલ્લાહની પનાહ",
+          "meaning": "હું જે તકલીફ અનુભવું છું અને જેનો મને ભય છે, તેની બુરાઈથી અલ્લાહ અને તેમની શક્તિની પનાહ માગું છું."
+        },
+        "ur": {
+          "title": "درد اور اندیشے سے اللہ کی پناہ",
+          "meaning": "میں اللہ اور اس کی قدرت کی پناہ مانگتا ہوں اس برائی سے جو میں محسوس کرتا ہوں اور جس کا مجھے اندیشہ ہے۔"
+        },
+        "ar": {
+          "title": "الاستعاذة بالله من الألم وما يُخشى",
+          "meaning": "ألجأ إلى الله وقدرته طلبًا للحماية من شر ما أشعر به وما أخاف وقوعه."
+        },
+        "hi": {
+          "title": "दर्द और भय से अल्लाह की पनाह",
+          "meaning": "मैं अल्लाह और उसकी क़ुदरत की पनाह माँगता हूँ उस बुराई से जिसे मैं महसूस करता हूँ और जिससे मुझे डर है।"
+        }
+      }
     }
   ],
   "topics": [],
-  "meaningNote": "Meanings in all languages are concise explanatory renderings prepared for this library, not quotations from a named translation. Use the linked verse to read the full context and published translations. Arabic scripture is distinct from Arabic explanatory meaning.",
-  "gujaratiTransliterationNote": "Gujarati-script pronunciation aids are approximate, not Qur'anic Arabic text or a substitute for listening to authentic recitation. Arabic sounds and tajwid cannot all be represented precisely in Gujarati."
+  "meaningNote": "Meanings in all languages are concise explanatory renderings prepared for this library. Quranic passages are distinguished from other supplications; other supplications are not presented as Quranic text, and missing source references are explicitly identified.",
+  "gujaratiTransliterationNote": "Gujarati-script pronunciation aids are approximate, not Qur'anic Arabic text or a substitute for listening to authentic recitation. Arabic sounds and tajwid cannot all be represented precisely in Gujarati.",
+  "categories": [
+    "quran",
+    "other"
+  ]
 }
