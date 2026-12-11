@@ -133,7 +133,8 @@
         "رزق",
         "રબ્બી ઇન્ની લિમા અન્ઝલ્તા ઇલય્યા મિન ખૈરિન ફકીર",
         "રબ્બિ ઇન્ની લિમા",
-        "મિન ખૈરિન ફકીર"
+        "મિન ખૈરિન ફકીર",
+        "Rbbi inni lima anzalta ilayya min khayrin faqeer"
       ],
       "source": "https://quran.com/28/24",
       "resources": [],
@@ -156,7 +157,8 @@
           "meaning": "ऐ मेरे रब! तू मेरी ओर जो भी भलाई भेजे, मैं उसका मोहताज हूँ।"
         }
       },
-      "transliterationGu": "રબ્બિ ઇન્ની લિમા અન્ઝલ્ત ઇલય્ય મિન્ ખય્રિન્ ફકીર."
+      "transliterationGu": "રબ્બિ ઇન્ની લિમા અન્ઝલ્ત ઇલય્ય મિન્ ખય્રિન્ ફકીર.",
+      "prophet": "Musa"
     },
     {
       "id": "25-74-dua",
@@ -190,7 +192,8 @@
         "રબ્બના હબલના મિન અઝવાજિના",
         "કુર્રતા અયુનિન",
         "ઝુરિયાતિના",
-        "લિલ મુત્તકીન ઇમામા"
+        "લિલ મુત્તકીન ઇમામા",
+        "Rabbana habla min azwajinaa wa durriyatina qurrata aayun wajalna lial mutqaeena imama"
       ],
       "source": "https://quran.com/25/74",
       "resources": [],
@@ -266,6 +269,427 @@
         }
       },
       "transliterationGu": "રબ્બના આતિના ફિદ્દુન્યા હસનતં વફિલ્ આખિરતિ હસનતં વકિના અઝાબન્નાર."
+    },
+    {
+      "id": "12-101-dua",
+      "title": "Dying in submission to Allah",
+      "surah": 12,
+      "surahName": "Yusuf",
+      "ayahStart": 101,
+      "ayahEnd": 101,
+      "scope": "excerpt",
+      "arabic": "تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+      "transliteration": "Tawaffani musliman wa alhiqni bis-salihin.",
+      "transliterationGu": "તવફ્ફની મુસ્લિમં વ અલ્હિક્ની બિસ્સાલિહીન.",
+      "meaning": "Let me die in submission to You and join me with the righteous.",
+      "topics": [
+        "Death",
+        "Akhirah",
+        "Submission",
+        "Righteousness",
+        "Good ending"
+      ],
+      "aliases": [
+        "رَبِّ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+        "rabbi tawaffani musliman",
+        "tawaffani musliman",
+        "alhiqni bissaliheen",
+        "husnul khatimah",
+        "maut",
+        "મૃત્યુ",
+        "મોત",
+        "موت",
+        "अच्छी मौत",
+        "તવફ્ફની મુસ્લિમન",
+        "Yusuf",
+        "Prophet Yusuf"
+      ],
+      "source": "https://quran.com/12/101",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "ઈમાન અને સમર્પણ સાથે મૃત્યુ",
+          "meaning": "મને તમારી આજ્ઞાનું પાલન કરનાર તરીકે મૃત્યુ આપો અને મને નેક લોકો સાથે જોડો."
+        },
+        "ur": {
+          "title": "اسلام پر وفات اور نیک لوگوں کی رفاقت",
+          "meaning": "مجھے فرمانبرداری کی حالت میں وفات دے اور نیک لوگوں کے ساتھ شامل فرما۔"
+        },
+        "ar": {
+          "title": "الوفاة على الإسلام والصلاح",
+          "meaning": "توفني على الإسلام واجعلني في زمرة الصالحين."
+        },
+        "hi": {
+          "title": "समर्पण की अवस्था में मृत्यु",
+          "meaning": "मुझे तेरी आज्ञा का पालन करते हुए मृत्यु दे और नेक लोगों में शामिल कर।"
+        }
+      },
+      "prophet": "Yusuf",
+      "textNote": "The exact continuous excerpt begins with Tawaffani. Rabbi occurs earlier in the ayah, not immediately before this excerpt."
+    },
+    {
+      "id": "21-83-dua",
+      "title": "Mercy in illness and suffering",
+      "surah": 21,
+      "surahName": "Al-Anbiya",
+      "ayahStart": 83,
+      "ayahEnd": 83,
+      "scope": "excerpt",
+      "arabic": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+      "transliteration": "Anni massaniya d-durru wa anta arhamur-rahimin.",
+      "transliterationGu": "અન્ની મસ્સનિયદ્દુર્રુ વ અન્ત અરહમુર્રાહિમીન.",
+      "meaning": "Adversity has touched me, and You are the most merciful of those who show mercy.",
+      "topics": [
+        "Illness",
+        "Hardship",
+        "Mercy",
+        "Healing",
+        "Suffering",
+        "Patience"
+      ],
+      "aliases": [
+        "Anni massani ad durru wa anti arhamar rahemeen",
+        "anni massani",
+        "arhamar rahemeen",
+        "arhamur rahimin",
+        "bimari",
+        "dard",
+        "pain",
+        "sickness",
+        "બીમારી",
+        "દર્દ",
+        "બિમારી",
+        "بیماری",
+        "درد",
+        "बीमारी",
+        "दर्द",
+        "Ayyub",
+        "Prophet Ayyub"
+      ],
+      "source": "https://quran.com/21/83",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "બીમારી અને દુઃખમાં દયા",
+          "meaning": "મને દુઃખ અને તકલીફ પહોંચી છે, અને તમે દયા કરનારાઓમાં સૌથી વધુ દયાળુ છો."
+        },
+        "ur": {
+          "title": "بیماری اور تکلیف میں رحمت",
+          "meaning": "مجھے تکلیف پہنچی ہے، اور تو رحم کرنے والوں میں سب سے بڑھ کر رحم کرنے والا ہے۔"
+        },
+        "ar": {
+          "title": "الرحمة عند المرض والضر",
+          "meaning": "أصابني الضر وأنت أرحم من يرحم."
+        },
+        "hi": {
+          "title": "बीमारी और तकलीफ़ में रहमत",
+          "meaning": "मुझे तकलीफ़ पहुँची है और तू रहम करने वालों में सबसे बढ़कर रहम करने वाला है।"
+        }
+      },
+      "prophet": "Ayyub"
+    },
+    {
+      "id": "3-173-dua",
+      "title": "Allah is sufficient for us",
+      "surah": 3,
+      "surahName": "Ali Imran",
+      "ayahStart": 173,
+      "ayahEnd": 173,
+      "scope": "excerpt",
+      "arabic": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+      "transliteration": "Hasbunallahu wa ni'mal-wakil.",
+      "transliterationGu": "હસ્બુનલ્લાહુ વ નિઅમલ્ વકીલ.",
+      "meaning": "Allah is enough for us, and He is the best One to entrust our affairs to.",
+      "topics": [
+        "Trust in Allah",
+        "Tawakkul",
+        "Fear",
+        "Protection",
+        "Hardship",
+        "Faith"
+      ],
+      "aliases": [
+        "Hasbunallahu wa naimal wakeel",
+        "hasbunallah",
+        "hasbi allah",
+        "ni mal wakeel",
+        "hasbunallahu wa nimal wakil",
+        "હસ્બુનલ્લાહ",
+        "હસ્બુનલ્લાહુ વ નેઅમલ વકીલ",
+        "dar",
+        "ભય",
+        "ડર",
+        "خوف",
+        "डर"
+      ],
+      "source": "https://quran.com/3/173",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "અલ્લાહ અમારા માટે પૂરતા છે",
+          "meaning": "અલ્લાહ અમારા માટે પૂરતા છે અને તેઓ અમારા કાર્યો સોંપવા માટે શ્રેષ્ઠ આધાર છે."
+        },
+        "ur": {
+          "title": "اللہ ہمارے لیے کافی ہے",
+          "meaning": "اللہ ہمارے لیے کافی ہے اور وہ بہترین کارساز ہے۔"
+        },
+        "ar": {
+          "title": "الله حسبنا",
+          "meaning": "الله كافينا وهو خير من نفوّض إليه أمورنا."
+        },
+        "hi": {
+          "title": "अल्लाह हमारे लिए काफ़ी है",
+          "meaning": "अल्लाह हमारे लिए काफ़ी है और वह सबसे अच्छा कारसाज़ है।"
+        }
+      },
+      "kind": "declaration"
+    },
+    {
+      "id": "14-40-dua",
+      "title": "Establishing salah for me and my descendants",
+      "surah": 14,
+      "surahName": "Ibrahim",
+      "ayahStart": 40,
+      "ayahEnd": 40,
+      "scope": "full",
+      "arabic": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+      "transliteration": "Rabbi-j'alni muqimas-salati wa min dhurriyyati, Rabbana wa taqabbal du'a.",
+      "transliterationGu": "રબ્બિજ્અલ્ની મુકીમસ્સલાતિ વ મિન્ ઝુર્રિય્યતી, રબ્બના વ તકબ્બલ્ દુઆ.",
+      "meaning": "My Lord, make me one who establishes prayer, and also from my descendants. Our Lord, accept my supplication.",
+      "topics": [
+        "Salah",
+        "Children",
+        "Family",
+        "Righteousness",
+        "Acceptance of dua",
+        "Descendants"
+      ],
+      "aliases": [
+        "Rabbijalni muqimas salaati wa durriyati rabbana wataqqabbal dua",
+        "rabbijalni",
+        "muqimas salati",
+        "wa min zurriyati",
+        "taqabbal dua",
+        "namaz",
+        "salaat",
+        "નમાઝ",
+        "સલાત",
+        "نماز",
+        "नमाज़",
+        "રબ્બિજઅલની મુકીમસ સલાતિ",
+        "Ibrahim",
+        "Prophet Ibrahim"
+      ],
+      "source": "https://quran.com/14/40",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "મારી અને મારા સંતાનોની નમાઝ",
+          "meaning": "હે મારા રબ! મને નમાઝ સ્થાપિત કરનાર બનાવો અને મારા વંશજોમાંથી પણ એવા બનાવો. હે અમારા રબ! મારી દુઆ સ્વીકારો."
+        },
+        "ur": {
+          "title": "میری اور میری اولاد کی نماز",
+          "meaning": "اے میرے رب! مجھے نماز قائم کرنے والا بنا اور میری اولاد میں سے بھی۔ اے ہمارے رب! میری دعا قبول فرما۔"
+        },
+        "ar": {
+          "title": "إقامة الصلاة لي ولذريتي",
+          "meaning": "يا رب، اجعلني محافظًا على إقامة الصلاة واجعل من ذريتي كذلك، وتقبّل دعائي."
+        },
+        "hi": {
+          "title": "मेरी और मेरी संतान की नमाज़",
+          "meaning": "ऐ मेरे रब! मुझे नमाज़ क़ायम करने वाला बना और मेरी संतान में से भी। ऐ हमारे रब! मेरी दुआ क़बूल कर।"
+        }
+      },
+      "prophet": "Ibrahim"
+    },
+    {
+      "id": "20-25-28-dua",
+      "title": "Ease my task and make my speech understood",
+      "surah": 20,
+      "surahName": "Taha",
+      "ayahStart": 25,
+      "ayahEnd": 28,
+      "scope": "excerpt",
+      "arabic": "رَبِّ اشْرَحْ لِي صَدْرِي\nوَيَسِّرْ لِي أَمْرِي\nوَاحْلُلْ عُقْدَةً مِنْ لِسَانِي\nيَفْقَهُوا قَوْلِي",
+      "transliteration": "Rabbi-shrah li sadri.\nWa yassir li amri.\nWahlul 'uqdatan min lisani.\nYafqahu qawli.",
+      "transliterationGu": "રબ્બિશ્રહ્ લી સદ્રી.\nવ યસ્સિર્ લી અમ્રી.\nવહ્લુલ્ ઉક્દતં મિન્ લિસાની.\nયફ્કહૂ કવ્લી.",
+      "meaning": "My Lord, expand my chest for me, ease my task, and untie a knot from my tongue so that they understand my words.",
+      "topics": [
+        "Ease",
+        "Communication",
+        "Speech",
+        "Confidence",
+        "Hardship",
+        "Learning",
+        "Public speaking"
+      ],
+      "aliases": [
+        "Rabbish rahli sadri wa yassirli amri wahluk uqdatan min kisani yaf qahu wawli",
+        "rabbish rahli sadri",
+        "rabbi shrahli",
+        "yassirli amri",
+        "wahlul uqdatan",
+        "min lisani",
+        "yafqahu qawli",
+        "interview",
+        "speech",
+        "bolna",
+        "વાતચીત",
+        "બોલવું",
+        "آسانی",
+        "تقریر",
+        "बोलना",
+        "રબ્બિશ રહલી સદ્રી",
+        "Musa",
+        "Prophet Musa"
+      ],
+      "source": "https://quran.com/20/25-28",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "મારું કાર્ય સરળ કરો અને મારી વાત સમજાય",
+          "meaning": "હે મારા રબ! મારી છાતી વિશાળ કરો, મારું કાર્ય સરળ કરો અને મારી જીભની ગાંઠ ખોલો, જેથી લોકો મારી વાત સમજી શકે."
+        },
+        "ur": {
+          "title": "کام میں آسانی اور بات سمجھانے کی دعا",
+          "meaning": "اے میرے رب! میرا سینہ کھول دے، میرا کام آسان کر دے اور میری زبان کی گرہ کھول دے تاکہ لوگ میری بات سمجھیں۔"
+        },
+        "ar": {
+          "title": "تيسير الأمر وفهم الكلام",
+          "meaning": "يا رب، وسّع صدري ويسّر مهمتي وأزل عقدة من لساني ليفهم الناس كلامي."
+        },
+        "hi": {
+          "title": "काम में आसानी और बात समझाने की दुआ",
+          "meaning": "ऐ मेरे रब! मेरा सीना खोल दे, मेरा काम आसान कर दे और मेरी ज़बान की गिरह खोल दे ताकि लोग मेरी बात समझें।"
+        }
+      },
+      "prophet": "Musa"
+    },
+    {
+      "id": "21-87-dua",
+      "title": "Repentance in distress",
+      "surah": 21,
+      "surahName": "Al-Anbiya",
+      "ayahStart": 87,
+      "ayahEnd": 87,
+      "scope": "excerpt",
+      "arabic": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+      "transliteration": "La ilaha illa anta, subhanaka, inni kuntu minaz-zalimin.",
+      "transliterationGu": "લા ઇલાહ ઇલ્લા અન્ત, સુબ્હાનક, ઇન્ની કુન્તુ મિનઝ્ઝાલિમીન.",
+      "meaning": "There is no deity worthy of worship except You. Glory be to You. I have indeed been among the wrongdoers.",
+      "topics": [
+        "Repentance",
+        "Forgiveness",
+        "Distress",
+        "Hardship",
+        "Tawhid",
+        "Humility"
+      ],
+      "aliases": [
+        "La illaha illa anta subhanaka inni kuntum minaz zaalimin",
+        "la ilaha illa anta",
+        "subhanaka inni kuntu",
+        "minaz zalimeen",
+        "tauba",
+        "maafi",
+        "માફી",
+        "તૌબા",
+        "તોબા",
+        "توبہ",
+        "معافی",
+        "माफ़ी",
+        "तौबा",
+        "લા ઇલાહ ઇલ્લા અન્ત",
+        "Yunus",
+        "Prophet Yunus"
+      ],
+      "source": "https://quran.com/21/87",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "તકલીફમાં તૌબા",
+          "meaning": "તમારા સિવાય કોઈ ઇબાદતને લાયક નથી. તમે પવિત્ર છો. ખરેખર હું અન્યાય કરનારાઓમાં હતો."
+        },
+        "ur": {
+          "title": "تکلیف میں توبہ",
+          "meaning": "تیرے سوا کوئی معبود نہیں۔ تو پاک ہے۔ بے شک میں ظلم کرنے والوں میں سے تھا۔"
+        },
+        "ar": {
+          "title": "التوبة عند الكرب",
+          "meaning": "لا معبود بحق إلا أنت، تنزّهت عن كل نقص، وقد كنت من الظالمين."
+        },
+        "hi": {
+          "title": "परेशानी में तौबा",
+          "meaning": "तेरे सिवा कोई इबादत के लायक़ नहीं। तू पाक है। बेशक मैं ज़ुल्म करने वालों में था।"
+        }
+      },
+      "prophet": "Yunus"
+    },
+    {
+      "id": "21-89-dua",
+      "title": "Do not leave me without offspring",
+      "surah": 21,
+      "surahName": "Al-Anbiya",
+      "ayahStart": 89,
+      "ayahEnd": 89,
+      "scope": "excerpt",
+      "arabic": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ",
+      "transliteration": "Rabbi la tadharni fardan wa anta khayrul-warithin.",
+      "transliterationGu": "રબ્બિ લા તઝર્ની ફર્દં વ અન્ત ખય્રુલ્ વારિસીન.",
+      "meaning": "My Lord, do not leave me alone without offspring, and You are the best of inheritors.",
+      "topics": [
+        "Children",
+        "Conceiving children",
+        "Descendants",
+        "Family",
+        "Loneliness"
+      ],
+      "aliases": [
+        "Rabbi la tadbarne fardaan wa anti kayru Al wareetheen",
+        "rabbi la tazarni fardan",
+        "rabbi la tadharni",
+        "khairul wariseen",
+        "khayrul warithin",
+        "aulad",
+        "baby",
+        "pregnancy",
+        "સંતાન",
+        "બાળક",
+        "اولاد",
+        "بے اولادی",
+        "संतान",
+        "રબ્બિ લા તઝરની",
+        "Zakariyya",
+        "Prophet Zakariyya"
+      ],
+      "source": "https://quran.com/21/89",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "સંતાન માટે દુઆ",
+          "meaning": "હે મારા રબ! મને સંતાન વિના એકલો ન છોડો, અને તમે સૌથી શ્રેષ્ઠ વારસદાર છો."
+        },
+        "ur": {
+          "title": "اولاد کے لیے دعا",
+          "meaning": "اے میرے رب! مجھے تنہا نہ چھوڑ، اور تو سب سے بہتر وارث ہے۔"
+        },
+        "ar": {
+          "title": "الدعاء بالذرية",
+          "meaning": "يا رب، لا تتركني وحيدًا بلا ذرية، وأنت خير الوارثين."
+        },
+        "hi": {
+          "title": "संतान के लिए दुआ",
+          "meaning": "ऐ मेरे रब! मुझे संतान के बिना अकेला न छोड़ और तू सबसे अच्छा वारिस है।"
+        }
+      },
+      "prophet": "Zakariyya"
     }
   ],
   "topics": [],
