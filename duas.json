@@ -29,7 +29,25 @@
       ],
       "source": "https://quran.com/17/24",
       "resources": [],
-      "page": null
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "મારા માતા-પિતા પર દયા",
+          "meaning": "હે મારા રબ! મારા માતા-પિતા પર દયા કરો, જેમ તેમણે મને નાનપણમાં ઉછેર્યો."
+        },
+        "ur": {
+          "title": "والدین کے لیے رحمت",
+          "meaning": "اے میرے رب! ان دونوں پر رحم فرما جیسے انہوں نے بچپن میں میری پرورش کی۔"
+        },
+        "ar": {
+          "title": "الدعاء للوالدين بالرحمة",
+          "meaning": "يا رب، ارحم والديّ كما ربّياني في صغري."
+        },
+        "hi": {
+          "title": "माता-पिता के लिए रहमत",
+          "meaning": "ऐ मेरे रब! उन दोनों पर दया कर, जैसे उन्होंने बचपन में मुझे पाला।"
+        }
+      }
     },
     {
       "id": "20-114-dua",
@@ -58,7 +76,25 @@
       ],
       "source": "https://quran.com/20/114",
       "resources": [],
-      "page": null
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "મારા જ્ઞાનમાં વધારો",
+          "meaning": "હે મારા રબ! મારા જ્ઞાનમાં વધારો કરો."
+        },
+        "ur": {
+          "title": "علم میں اضافہ",
+          "meaning": "اے میرے رب! میرے علم میں اضافہ فرما۔"
+        },
+        "ar": {
+          "title": "طلب زيادة العلم",
+          "meaning": "يا رب، زدني علمًا."
+        },
+        "hi": {
+          "title": "ज्ञान में वृद्धि",
+          "meaning": "ऐ मेरे रब! मेरा ज्ञान बढ़ा।"
+        }
+      }
     },
     {
       "id": "28-24-dua",
@@ -91,7 +127,25 @@
       ],
       "source": "https://quran.com/28/24",
       "resources": [],
-      "page": null
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "અલ્લાહની ભલાઈની જરૂર",
+          "meaning": "હે મારા રબ! તમે મારા તરફ જે કંઈ ભલાઈ મોકલો, તેની મને જરૂર છે."
+        },
+        "ur": {
+          "title": "اللہ کی عطا کردہ بھلائی کی حاجت",
+          "meaning": "اے میرے رب! جو بھی بھلائی تو میری طرف نازل فرمائے، میں اس کا محتاج ہوں۔"
+        },
+        "ar": {
+          "title": "الافتقار إلى خير الله",
+          "meaning": "يا رب، إني محتاج إلى كل خير ترسله إليّ."
+        },
+        "hi": {
+          "title": "अल्लाह की भलाई की ज़रूरत",
+          "meaning": "ऐ मेरे रब! तू मेरी ओर जो भी भलाई भेजे, मैं उसका मोहताज हूँ।"
+        }
+      }
     },
     {
       "id": "25-74-dua",
@@ -124,7 +178,25 @@
       ],
       "source": "https://quran.com/25/74",
       "resources": [],
-      "page": null
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "જીવનસાથી અને સંતાનો",
+          "meaning": "હે અમારા રબ! અમારા જીવનસાથીઓ અને સંતાનોને અમારી આંખોની ઠંડક બનાવો અને અમને તકવા રાખનારાઓ માટે આદર્શ બનાવો."
+        },
+        "ur": {
+          "title": "ازواج اور اولاد",
+          "meaning": "اے ہمارے رب! ہمیں ہمارے شریکِ حیات اور اولاد سے آنکھوں کی ٹھنڈک عطا فرما اور ہمیں پرہیزگاروں کا پیشوا بنا۔"
+        },
+        "ar": {
+          "title": "الدعاء للأزواج والذرية",
+          "meaning": "يا ربنا، اجعل في أزواجنا وذرياتنا ما تقرّ به أعيننا، واجعلنا قدوة للمتقين."
+        },
+        "hi": {
+          "title": "जीवनसाथी और संतान",
+          "meaning": "ऐ हमारे रब! हमारे जीवनसाथियों और संतानों को हमारी आँखों की ठंडक बना और हमें परहेज़गारों का आदर्श बना।"
+        }
+      }
     },
     {
       "id": "2-201-dua",
@@ -153,9 +225,27 @@
       ],
       "source": "https://quran.com/2/201",
       "resources": [],
-      "page": null
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "દુનિયા અને આખિરતની ભલાઈ",
+          "meaning": "હે અમારા રબ! અમને દુનિયામાં ભલાઈ આપો, આખિરતમાં પણ ભલાઈ આપો અને અમને આગની સજાથી બચાવો."
+        },
+        "ur": {
+          "title": "دنیا اور آخرت کی بھلائی",
+          "meaning": "اے ہمارے رب! ہمیں دنیا میں بھلائی عطا فرما اور آخرت میں بھی بھلائی عطا فرما، اور ہمیں آگ کے عذاب سے بچا۔"
+        },
+        "ar": {
+          "title": "خير الدنيا والآخرة",
+          "meaning": "يا ربنا، أعطنا الخير في الدنيا والخير في الآخرة، واحمنا من عذاب النار."
+        },
+        "hi": {
+          "title": "दुनिया और आख़िरत की भलाई",
+          "meaning": "ऐ हमारे रब! हमें दुनिया में भलाई दे और आख़िरत में भी भलाई दे, और हमें आग के अज़ाब से बचा।"
+        }
+      }
     }
   ],
   "topics": [],
-  "meaningNote": "English meanings are concise renderings prepared for this library, not quotations from a named translation. Use the linked verse to read the full context and published translations. Arabic is shown in conventional spelling; all five entries are supplication excerpts."
+  "meaningNote": "Meanings in all languages are concise explanatory renderings prepared for this library, not quotations from a named translation. Use the linked verse to read the full context and published translations. Arabic scripture is distinct from Arabic explanatory meaning."
 }
