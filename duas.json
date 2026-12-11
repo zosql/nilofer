@@ -25,7 +25,10 @@
         "walidain",
         "mummy papa",
         "માતા પિતા",
-        "والدین"
+        "والدین",
+        "રબ્બિર હમહુમા",
+        "રબ્બિ ઇરહમહુમા",
+        "રબ્બિર હમ્હુમા કમા રબ્બયાની સગીરા"
       ],
       "source": "https://quran.com/17/24",
       "resources": [],
@@ -47,7 +50,8 @@
           "title": "माता-पिता के लिए रहमत",
           "meaning": "ऐ मेरे रब! उन दोनों पर दया कर, जैसे उन्होंने बचपन में मुझे पाला।"
         }
-      }
+      },
+      "transliterationGu": "રબ્બિર્ હમ્હુમા કમા રબ્બયાની સગીરા."
     },
     {
       "id": "20-114-dua",
@@ -72,7 +76,9 @@
         "study",
         "exam",
         "જ્ઞાન",
-        "علم"
+        "علم",
+        "રબ્બી ઝિદની ઇલ્મા",
+        "રબ્બિ જિદની ઇલ્મા"
       ],
       "source": "https://quran.com/20/114",
       "resources": [],
@@ -94,7 +100,8 @@
           "title": "ज्ञान में वृद्धि",
           "meaning": "ऐ मेरे रब! मेरा ज्ञान बढ़ा।"
         }
-      }
+      },
+      "transliterationGu": "રબ્બિ ઝિદ્ની ઇલ્મા."
     },
     {
       "id": "28-24-dua",
@@ -123,7 +130,10 @@
         "financial hardship",
         "rozi",
         "રોજી",
-        "رزق"
+        "رزق",
+        "રબ્બી ઇન્ની લિમા અન્ઝલ્તા ઇલય્યા મિન ખૈરિન ફકીર",
+        "રબ્બિ ઇન્ની લિમા",
+        "મિન ખૈરિન ફકીર"
       ],
       "source": "https://quran.com/28/24",
       "resources": [],
@@ -145,7 +155,8 @@
           "title": "अल्लाह की भलाई की ज़रूरत",
           "meaning": "ऐ मेरे रब! तू मेरी ओर जो भी भलाई भेजे, मैं उसका मोहताज हूँ।"
         }
-      }
+      },
+      "transliterationGu": "રબ્બિ ઇન્ની લિમા અન્ઝલ્ત ઇલય્ય મિન્ ખય્રિન્ ફકીર."
     },
     {
       "id": "25-74-dua",
@@ -174,7 +185,12 @@
         "shadi",
         "spouse",
         "બાળકો",
-        "اولاد"
+        "اولاد",
+        "રબ્બના હબ લના",
+        "રબ્બના હબલના મિન અઝવાજિના",
+        "કુર્રતા અયુનિન",
+        "ઝુરિયાતિના",
+        "લિલ મુત્તકીન ઇમામા"
       ],
       "source": "https://quran.com/25/74",
       "resources": [],
@@ -196,7 +212,8 @@
           "title": "जीवनसाथी और संतान",
           "meaning": "ऐ हमारे रब! हमारे जीवनसाथियों और संतानों को हमारी आँखों की ठंडक बना और हमें परहेज़गारों का आदर्श बना।"
         }
-      }
+      },
+      "transliterationGu": "રબ્બના હબ્ લના મિન્ અઝ્વાજિના વ ઝુર્રિય્યાતિના કુર્રત અઅયુનિન્ વજ્અલ્ના લિલ્મુત્તકીન ઇમામા."
     },
     {
       "id": "2-201-dua",
@@ -221,7 +238,11 @@
         "hasana",
         "akhirat",
         "jahannam",
-        "آخرت"
+        "آخرت",
+        "રબ્બના આતિના ફિદ્દુનિયા હસનતન",
+        "રબ્બના આતના",
+        "વકિના અઝાબન્નાર",
+        "ફિદ્દુન્યા હસનતન"
       ],
       "source": "https://quran.com/2/201",
       "resources": [],
@@ -243,9 +264,11 @@
           "title": "दुनिया और आख़िरत की भलाई",
           "meaning": "ऐ हमारे रब! हमें दुनिया में भलाई दे और आख़िरत में भी भलाई दे, और हमें आग के अज़ाब से बचा।"
         }
-      }
+      },
+      "transliterationGu": "રબ્બના આતિના ફિદ્દુન્યા હસનતં વફિલ્ આખિરતિ હસનતં વકિના અઝાબન્નાર."
     }
   ],
   "topics": [],
-  "meaningNote": "Meanings in all languages are concise explanatory renderings prepared for this library, not quotations from a named translation. Use the linked verse to read the full context and published translations. Arabic scripture is distinct from Arabic explanatory meaning."
+  "meaningNote": "Meanings in all languages are concise explanatory renderings prepared for this library, not quotations from a named translation. Use the linked verse to read the full context and published translations. Arabic scripture is distinct from Arabic explanatory meaning.",
+  "gujaratiTransliterationNote": "Gujarati-script pronunciation aids are approximate, not Qur'anic Arabic text or a substitute for listening to authentic recitation. Arabic sounds and tajwid cannot all be represented precisely in Gujarati."
 }
