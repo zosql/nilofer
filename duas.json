@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "17-24-dua",
+      "title": "Mercy for my parents",
+      "surah": 17,
+      "surahName": "Al-Isra",
+      "ayahStart": 24,
+      "ayahEnd": 24,
+      "scope": "excerpt",
+      "arabic": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+      "transliteration": "Rabbir hamhuma kama rabbayani saghira.",
+      "meaning": "My Lord, have mercy on them as they raised me when I was little.",
+      "topics": [
+        "Parents",
+        "Old age",
+        "Mercy",
+        "Family"
+      ],
+      "aliases": [
+        "rabbi irhamhuma",
+        "rabbir hamhuma",
+        "maa baap",
+        "walidain",
+        "mummy papa",
+        "માતા પિતા",
+        "والدین"
+      ],
+      "source": "https://quran.com/17/24",
+      "resources": [],
+      "page": null
+    },
+    {
+      "id": "20-114-dua",
+      "title": "Increase me in knowledge",
+      "surah": 20,
+      "surahName": "Taha",
+      "ayahStart": 114,
+      "ayahEnd": 114,
+      "scope": "excerpt",
+      "arabic": "رَبِّ زِدْنِي عِلْمًا",
+      "transliteration": "Rabbi zidni ilma.",
+      "meaning": "My Lord, increase me in knowledge.",
+      "topics": [
+        "Knowledge",
+        "Learning",
+        "Education"
+      ],
+      "aliases": [
+        "rabbi zidnee ilmaa",
+        "ilm",
+        "padhai",
+        "study",
+        "exam",
+        "જ્ઞાન",
+        "علم"
+      ],
+      "source": "https://quran.com/20/114",
+      "resources": [],
+      "page": null
+    },
+    {
+      "id": "28-24-dua",
+      "title": "In need of Allah’s goodness",
+      "surah": 28,
+      "surahName": "Al-Qasas",
+      "ayahStart": 24,
+      "ayahEnd": 24,
+      "scope": "excerpt",
+      "arabic": "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+      "transliteration": "Rabbi inni lima anzalta ilayya min khayrin faqir.",
+      "meaning": "My Lord, I am in need of whatever good You send down to me.",
+      "topics": [
+        "Rizq",
+        "Hardship",
+        "Need",
+        "Livelihood"
+      ],
+      "aliases": [
+        "rabbi inni lima",
+        "khairin fakeer",
+        "paise",
+        "paisa",
+        "money",
+        "job",
+        "financial hardship",
+        "rozi",
+        "રોજી",
+        "رزق"
+      ],
+      "source": "https://quran.com/28/24",
+      "resources": [],
+      "page": null
+    },
+    {
+      "id": "25-74-dua",
+      "title": "Spouses and children",
+      "surah": 25,
+      "surahName": "Al-Furqan",
+      "ayahStart": 74,
+      "ayahEnd": 74,
+      "scope": "excerpt",
+      "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "transliteration": "Rabbana hab lana min azwajina wa dhurriyyatina qurrata a'yunin waj'alna lil-muttaqina imama.",
+      "meaning": "Our Lord, grant us joy through our spouses and offspring, and make us an example for those mindful of You.",
+      "topics": [
+        "Marriage",
+        "Children",
+        "Family",
+        "Righteousness",
+        "Taqwa"
+      ],
+      "aliases": [
+        "rabbana hablana",
+        "qurrata ayun",
+        "bachche",
+        "bachchon",
+        "aulad",
+        "shadi",
+        "spouse",
+        "બાળકો",
+        "اولاد"
+      ],
+      "source": "https://quran.com/25/74",
+      "resources": [],
+      "page": null
+    },
+    {
+      "id": "2-201-dua",
+      "title": "Good in this world and the Hereafter",
+      "surah": 2,
+      "surahName": "Al-Baqarah",
+      "ayahStart": 201,
+      "ayahEnd": 201,
+      "scope": "excerpt",
+      "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "transliteration": "Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina adhaban-nar.",
+      "meaning": "Our Lord, grant us goodness in this world and goodness in the Hereafter, and protect us from the punishment of the Fire.",
+      "topics": [
+        "Dunya",
+        "Akhirah",
+        "Protection",
+        "Goodness"
+      ],
+      "aliases": [
+        "rabbana aatina",
+        "fid dunya",
+        "hasana",
+        "akhirat",
+        "jahannam",
+        "آخرت"
+      ],
+      "source": "https://quran.com/2/201",
+      "resources": [],
+      "page": null
+    }
+  ],
+  "topics": [],
+  "meaningNote": "English meanings are concise renderings prepared for this library, not quotations from a named translation. Use the linked verse to read the full context and published translations. Arabic is shown in conventional spelling; all five entries are supplication excerpts."
+}
