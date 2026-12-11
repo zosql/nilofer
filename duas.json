@@ -768,6 +768,457 @@
           "meaning": "मैं अल्लाह और उसकी क़ुदरत की पनाह माँगता हूँ उस बुराई से जिसे मैं महसूस करता हूँ और जिससे मुझे डर है।"
         }
       }
+    },
+    {
+      "id": "other-return-from-journey",
+      "category": "other",
+      "kind": "declaration",
+      "title": "Returning from a journey with gratitude",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ\nآيِبُونَ تَائِبُونَ عَابِدُونَ سَاجِدُونَ لِرَبِّنَا حَامِدُونَ\nصَدَقَ اللَّهُ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lahu, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir.\nAyibuna ta'ibuna 'abiduna sajiduna li-rabbina hamidun.\nSadaqallahu wa'dahu wa nasara 'abdahu wa hazamal-ahzaba wahdahu.",
+      "transliterationGu": "લા ઇલાહ ઇલ્લલ્લાહુ વહ્દહૂ લા શરીક લહૂ, લહુલ્ મુલ્કુ વ લહુલ્ હમ્દુ વ હુવ અલા કુલ્લિ શય્ઇન્ કદીર.\nઆયિબૂના તાઇબૂના આબિદૂના સાજિદૂના લિરબ્બિના હામિદૂન.\nસદકલ્લાહુ વઅદહૂ વ નસર અબ્દહૂ વ હઝમલ્ અહ્ઝાબ વહ્દહૂ.",
+      "meaning": "There is no deity worthy of worship except Allah alone, without partner. His is sovereignty and praise, and He has power over everything. We return, repenting, worshipping, prostrating and praising our Lord. Allah fulfilled His promise, helped His servant and defeated the confederates alone.",
+      "topics": [
+        "Travel",
+        "Gratitude",
+        "Tawhid",
+        "Repentance",
+        "Worship",
+        "Remembrance"
+      ],
+      "aliases": [
+        "la ilaha illallahu wahdahu la sharika lahu",
+        "ayibuna taibuna abiduna sajiduna",
+        "sadaqallahu wadahu",
+        "safar",
+        "મુસાફરી",
+        "سفر",
+        "यात्रा"
+      ],
+      "source": null,
+      "sourceStatus": "not-recorded",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "મુસાફરીથી પરત ફરતાં શુક્ર",
+          "meaning": "એકલા અલ્લાહ સિવાય કોઈ ઇબાદતને લાયક નથી; તેમનો કોઈ ભાગીદાર નથી. રાજ્ય અને પ્રશંસા તેમના જ છે અને તેઓ દરેક વસ્તુ પર શક્તિમાન છે. અમે પાછા ફરીએ છીએ, તૌબા કરીએ છીએ, ઇબાદત અને સજદા કરીએ છીએ અને અમારા રબની પ્રશંસા કરીએ છીએ. અલ્લાહે પોતાનું વચન સાચું કર્યું, પોતાના બંદાને મદદ કરી અને એકલાએ વિરોધી જૂથોને હરાવ્યાં."
+        },
+        "ur": {
+          "title": "سفر سے واپسی پر شکر",
+          "meaning": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں۔ بادشاہی اور حمد اسی کے لیے ہے اور وہ ہر چیز پر قادر ہے۔ ہم واپس آنے والے، توبہ کرنے والے، عبادت اور سجدہ کرنے والے اور اپنے رب کی حمد کرنے والے ہیں۔ اللہ نے اپنا وعدہ سچا کیا، اپنے بندے کی مدد کی اور اکیلے ہی مخالف لشکروں کو شکست دی۔"
+        },
+        "ar": {
+          "title": "ذكر العودة من السفر",
+          "meaning": "لا معبود بحق إلا الله وحده بلا شريك، له الملك والثناء وهو قادر على كل شيء. نعود تائبين عابدين ساجدين حامدين ربنا. أنجز الله وعده ونصر عبده وهزم الأحزاب وحده."
+        },
+        "hi": {
+          "title": "यात्रा से लौटते समय शुक्र",
+          "meaning": "अल्लाह के सिवा कोई इबादत के लायक़ नहीं। वह अकेला है, उसका कोई साझी नहीं। बादशाही और प्रशंसा उसी की है और वह हर चीज़ पर क़ादिर है। हम लौटने वाले, तौबा करने वाले, इबादत और सज्दा करने वाले और अपने रब की प्रशंसा करने वाले हैं। अल्लाह ने अपना वादा पूरा किया, अपने बंदे की मदद की और अकेले ही विरोधी दलों को हराया।"
+        }
+      }
+    },
+    {
+      "id": "other-health-hearing-vision",
+      "category": "other",
+      "kind": "supplication",
+      "title": "Well-being in body, hearing and sight",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لاَ إِلَهَ إِلاَّ أَنْتَ\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ لاَ إِلَهَ إِلاَّ أَنْتَ",
+      "transliteration": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi basari, la ilaha illa anta.\nAllahumma inni a'udhu bika minal-kufri wal-faqri. Allahumma inni a'udhu bika min 'adhabil-qabri, la ilaha illa anta.",
+      "transliterationGu": "અલ્લાહુમ્મ આફિની ફી બદની, અલ્લાહુમ્મ આફિની ફી સમ્ઈ, અલ્લાહુમ્મ આફિની ફી બસરી, લા ઇલાહ ઇલ્લા અન્ત.\nઅલ્લાહુમ્મ ઇન્ની અઊઝુ બિક મિનલ્ કુફ્રિ વલ્ ફક્રિ. અલ્લાહુમ્મ ઇન્ની અઊઝુ બિક મિન્ અઝાબિલ્ કબ્રિ, લા ઇલાહ ઇલ્લા અન્ત.",
+      "meaning": "O Allah, grant me well-being in my body, hearing and sight. There is no deity worthy of worship except You. O Allah, I seek refuge in You from disbelief and poverty, and from the punishment of the grave. There is no deity worthy of worship except You.",
+      "topics": [
+        "Health",
+        "Hearing",
+        "Eyesight",
+        "Healing",
+        "Protection",
+        "Disbelief",
+        "Poverty",
+        "Grave",
+        "Seeking refuge in Allah"
+      ],
+      "aliases": [
+        "allahumma afini fi badani",
+        "afini fi sami",
+        "afini fi basari",
+        "azabil qabr",
+        "sehat",
+        "eyes",
+        "ears",
+        "આંખ",
+        "કાન",
+        "સ્વાસ્થ્ય",
+        "صحت",
+        "आँख",
+        "कान"
+      ],
+      "source": null,
+      "sourceStatus": "not-recorded",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "શરીર, સાંભળવાની અને જોવાની શક્તિની સલામતી",
+          "meaning": "હે અલ્લાહ! મારા શરીરમાં, સાંભળવાની શક્તિમાં અને દૃષ્ટિમાં સલામતી આપો. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી. હે અલ્લાહ! કુફ્ર અને ગરીબીથી તથા કબરની સજાથી તમારી પનાહ માગું છું. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી."
+        },
+        "ur": {
+          "title": "جسم، سماعت اور بصارت کی عافیت",
+          "meaning": "اے اللہ! میرے جسم، میری سماعت اور میری بصارت میں عافیت عطا فرما۔ تیرے سوا کوئی معبود نہیں۔ اے اللہ! میں کفر اور فقر سے اور عذابِ قبر سے تیری پناہ مانگتا ہوں۔ تیرے سوا کوئی معبود نہیں۔"
+        },
+        "ar": {
+          "title": "العافية في البدن والسمع والبصر",
+          "meaning": "يا الله، ارزقني العافية في جسمي وسمعي وبصري، لا معبود بحق إلا أنت. أستجير بك من الكفر والفقر وعذاب القبر، لا معبود بحق إلا أنت."
+        },
+        "hi": {
+          "title": "शरीर, सुनने और देखने की आफ़ियत",
+          "meaning": "ऐ अल्लाह! मेरे शरीर, सुनने और देखने की शक्ति में आफ़ियत दे। तेरे सिवा कोई इबादत के लायक़ नहीं। ऐ अल्लाह! मैं कुफ़्र, ग़रीबी और क़ब्र के अज़ाब से तेरी पनाह माँगता हूँ। तेरे सिवा कोई इबादत के लायक़ नहीं।"
+        }
+      }
+    },
+    {
+      "id": "9-129-dua",
+      "category": "quran",
+      "kind": "declaration",
+      "title": "Allah is sufficient for me",
+      "surah": 9,
+      "surahName": "At-Tawbah",
+      "ayahStart": 129,
+      "ayahEnd": 129,
+      "scope": "excerpt",
+      "arabic": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+      "transliteration": "Hasbiyallahu la ilaha illa huwa, 'alayhi tawakkaltu wa huwa rabbul-'arshil-'azim.",
+      "transliterationGu": "હસ્બિયલ્લાહુ લા ઇલાહ ઇલ્લા હુવ, અલય્હિ તવક્કલ્તુ વ હુવ રબ્બુલ્ અર્શિલ્ અઝીમ.",
+      "meaning": "Allah is enough for me. There is no deity worthy of worship except Him. I put my trust in Him, and He is the Lord of the mighty Throne.",
+      "topics": [
+        "Trust in Allah",
+        "Tawakkul",
+        "Tawhid",
+        "Faith",
+        "Hardship",
+        "Protection"
+      ],
+      "aliases": [
+        "حَسْبِيَ اللّٰهُ لَا إِلٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيْمِ",
+        "hasbiyallahu",
+        "hasbiyallah la ilaha illa huwa",
+        "alayhi tawakkaltu",
+        "હસ્બિયલ્લાહુ",
+        "حسبی اللہ"
+      ],
+      "source": "https://quran.com/9/129",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "અલ્લાહ મારા માટે પૂરતા છે",
+          "meaning": "અલ્લાહ મારા માટે પૂરતા છે. તેમના સિવાય કોઈ ઇબાદતને લાયક નથી. મેં તેમના પર ભરોસો રાખ્યો છે અને તેઓ મહાન અર્શના રબ છે."
+        },
+        "ur": {
+          "title": "اللہ میرے لیے کافی ہے",
+          "meaning": "اللہ میرے لیے کافی ہے۔ اس کے سوا کوئی معبود نہیں۔ اسی پر میں نے بھروسا کیا اور وہ عرشِ عظیم کا رب ہے۔"
+        },
+        "ar": {
+          "title": "الله كافيني",
+          "meaning": "الله يكفيني، لا معبود بحق سواه، عليه اعتمدت وهو رب العرش العظيم."
+        },
+        "hi": {
+          "title": "अल्लाह मेरे लिए काफ़ी है",
+          "meaning": "अल्लाह मेरे लिए काफ़ी है। उसके सिवा कोई इबादत के लायक़ नहीं। मैंने उसी पर भरोसा किया और वह महान अर्श का रब है।"
+        }
+      }
+    },
+    {
+      "id": "other-quran-spring-of-heart",
+      "category": "other",
+      "kind": "supplication",
+      "title": "Make the Quran the spring of my heart",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "اللَّهُمَّ اجْعَلِ القُرْآنَ رَبِيعَ قَلْبِي وَنُورَ صَدْرِي وَجَلَاءَ حُزْنِي وَذَهَابَ هَمِّي",
+      "transliteration": "Allahumma-j'alil-Qur'ana rabi'a qalbi, wa nura sadri, wa jala'a huzni, wa dhahaba hammi.",
+      "transliterationGu": "અલ્લાહુમ્મજ્અલિલ્ કુરઆન રબીઅ કલ્બી, વ નૂર સદ્રી, વ જલાઅ હુઝ્ની, વ ઝહાબ હમ્મી.",
+      "meaning": "O Allah, make the Quran the springtime of my heart, the light of my chest, the clearing away of my sorrow and the removal of my worry.",
+      "topics": [
+        "Quran",
+        "Sadness",
+        "Worry",
+        "Distress",
+        "Healing",
+        "Faith"
+      ],
+      "aliases": [
+        "allahumma ijalil quran rabia qalbi",
+        "rabeea qalbi",
+        "noora sadri",
+        "jala huzni",
+        "dhahaba hammi",
+        "grief",
+        "anxiety",
+        "ચિંતા",
+        "ઉદાસી",
+        "غم",
+        "حزن",
+        "चिंता"
+      ],
+      "source": null,
+      "sourceStatus": "not-recorded",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "કુરઆન મારા દિલની વસંત બને",
+          "meaning": "હે અલ્લાહ! કુરઆનને મારા દિલની વસંત, મારી છાતીનો પ્રકાશ, મારા દુઃખને દૂર કરનાર અને મારી ચિંતા દૂર કરનાર બનાવો."
+        },
+        "ur": {
+          "title": "قرآن میرے دل کی بہار بنے",
+          "meaning": "اے اللہ! قرآن کو میرے دل کی بہار، میرے سینے کا نور، میرے غم کا ازالہ اور میری پریشانی دور کرنے والا بنا دے۔"
+        },
+        "ar": {
+          "title": "القرآن ربيع القلب",
+          "meaning": "يا الله، اجعل القرآن حياةً وبهجةً لقلبي ونورًا لصدري، وأزل به حزني وهمي."
+        },
+        "hi": {
+          "title": "क़ुरआन मेरे दिल की बहार बने",
+          "meaning": "ऐ अल्लाह! क़ुरआन को मेरे दिल की बहार, मेरे सीने का नूर, मेरे दुख का निवारण और मेरी चिंता दूर करने वाला बना।"
+        }
+      }
+    },
+    {
+      "id": "other-forgiveness-wronging-self",
+      "category": "other",
+      "kind": "supplication",
+      "title": "Forgive me for wronging myself",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+      "transliteration": "Allahumma inni zalamtu nafsi zulman kathiran, wa la yaghfirudh-dhunuba illa anta, faghfir li maghfiratan min 'indika warhamni, innaka antal-ghafurur-rahim.",
+      "transliterationGu": "અલ્લાહુમ્મ ઇન્ની ઝલમ્તુ નફ્સી ઝુલ્મં કસીરં, વ લા યગ્ફિરુઝ્ઝુનૂબ ઇલ્લા અન્ત, ફગ્ફિર્ લી મગ્ફિરતં મિન્ ઇન્દિક વરહમ્ની, ઇન્નક અન્તલ્ ગફૂરુર્રહીમ.",
+      "meaning": "O Allah, I have greatly wronged myself, and no one forgives sins except You. Grant me forgiveness from You and have mercy on me. You are the All-Forgiving, the Most Merciful.",
+      "topics": [
+        "Forgiveness",
+        "Repentance",
+        "Mercy",
+        "Humility",
+        "Sins"
+      ],
+      "aliases": [
+        "allahumma inni zalamtu nafsi",
+        "zulman kaseera",
+        "faghfirli maghfiratan",
+        "maghfirat",
+        "maafi",
+        "માફી",
+        "گناہ",
+        "गुनाह"
+      ],
+      "source": null,
+      "sourceStatus": "not-recorded",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "પોતાની ભૂલો માટે માફી",
+          "meaning": "હે અલ્લાહ! મેં મારી જાત પર ઘણો અન્યાય કર્યો છે. તમારા સિવાય કોઈ પાપો માફ કરતું નથી. તમારી તરફથી મને માફી આપો અને મારા પર દયા કરો. ખરેખર તમે ખૂબ માફ કરનાર, અત્યંત દયાળુ છો."
+        },
+        "ur": {
+          "title": "اپنے نفس پر ظلم کی معافی",
+          "meaning": "اے اللہ! میں نے اپنے نفس پر بہت ظلم کیا ہے، اور تیرے سوا کوئی گناہ معاف نہیں کرتا۔ مجھے اپنی طرف سے مغفرت عطا فرما اور مجھ پر رحم فرما۔ بے شک تو بہت بخشنے والا، نہایت رحم کرنے والا ہے۔"
+        },
+        "ar": {
+          "title": "المغفرة بعد ظلم النفس",
+          "meaning": "يا الله، لقد ظلمت نفسي كثيرًا ولا يغفر الذنوب غيرك. امنحني مغفرة من عندك وارحمني، فأنت كثير المغفرة والرحمة."
+        },
+        "hi": {
+          "title": "अपने ऊपर किए ज़ुल्म की माफ़ी",
+          "meaning": "ऐ अल्लाह! मैंने अपने ऊपर बहुत ज़ुल्म किया है और तेरे सिवा कोई गुनाह माफ़ नहीं करता। मुझे अपनी ओर से मग़फ़िरत दे और मुझ पर रहम कर। बेशक तू बहुत माफ़ करने वाला, अत्यंत दयालु है।"
+        }
+      }
+    },
+    {
+      "id": "other-contentment-after-decree",
+      "category": "other",
+      "kind": "supplication",
+      "title": "Contentment after Allah's decree",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "اللَّهمَّ إنِّي أسألُكَ الرِّضا بعدَ القضاءِ",
+      "transliteration": "Allahumma inni as'alukar-rida ba'dal-qada'.",
+      "transliterationGu": "અલ્લાહુમ્મ ઇન્ની અસ્અલુકર્રિદા બઅદલ્ કદા.",
+      "meaning": "O Allah, I ask You for contentment after Your decree.",
+      "topics": [
+        "Contentment",
+        "Divine decree",
+        "Patience",
+        "Submission",
+        "Trust in Allah"
+      ],
+      "aliases": [
+        "allahumma inni asaluka rida badal qada",
+        "rida badal qada",
+        "raza",
+        "qadr",
+        "taqdeer",
+        "તકદીર",
+        "સંતોષ",
+        "رضا",
+        "تقدیر",
+        "तक़दीर"
+      ],
+      "source": null,
+      "sourceStatus": "not-recorded",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "અલ્લાહના નિર્ણય પછી સંતોષ",
+          "meaning": "હે અલ્લાહ! તમારા નિર્ણય પછી તેનાથી રાજી રહેવાની શક્તિ હું તમારી પાસે માગું છું."
+        },
+        "ur": {
+          "title": "اللہ کے فیصلے کے بعد رضا",
+          "meaning": "اے اللہ! میں تجھ سے تیرے فیصلے کے بعد اس پر راضی رہنے کی توفیق مانگتا ہوں۔"
+        },
+        "ar": {
+          "title": "الرضا بعد القضاء",
+          "meaning": "يا الله، أسألك أن ترزقني الرضا بعد وقوع ما قضيت."
+        },
+        "hi": {
+          "title": "अल्लाह के फ़ैसले के बाद संतोष",
+          "meaning": "ऐ अल्लाह! मैं तुझसे तेरे फ़ैसले के बाद उस पर राज़ी रहने की तौफ़ीक़ माँगता हूँ।"
+        }
+      }
+    },
+    {
+      "id": "other-morning-fitrah",
+      "category": "other",
+      "kind": "declaration",
+      "title": "Beginning the morning upon the fitrah of Islam",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "أَصْبَحْنَا عَلَىٰ فِطْرَةِ الْإِسْلَامِ وَعَلَىٰ كَلِمَةِ الْإِخْلَاصِ وَعَلَىٰ دِيْنِ نَبِيِّنَا مُحَمَّدٍ وَعَلَىٰ مِلَّةِ أَبِيْنَا إِبْرَاهِيْمَ حَنِيْفًا مُّسْلِمًا وَّمَا كَانَ مِنَ الْمُشْرِكِيْنَ",
+      "transliteration": "Asbahna 'ala fitratil-Islami, wa 'ala kalimatil-ikhlasi, wa 'ala dini nabiyyina Muhammadin, wa 'ala millati abina Ibrahima, hanifan musliman wa ma kana minal-mushrikin.",
+      "transliterationGu": "અસ્બહ્ના અલા ફિત્રતિલ્ ઇસ્લામિ, વ અલા કલિમતિલ્ ઇખ્લાસિ, વ અલા દીનિ નબિય્યિના મુહમ્મદિન્, વ અલા મિલ્લતિ અબીના ઇબ્રાહીમ, હનીફં મુસ્લિમં વ મા કાન મિનલ્ મુશ્રિકીન.",
+      "meaning": "We have entered the morning upon the natural disposition of Islam, the declaration of sincere monotheism, the religion of our Prophet Muhammad, and the way of our forefather Ibrahim, upright and in submission to Allah, who was not among those who associated partners with Him.",
+      "topics": [
+        "Morning",
+        "Faith",
+        "Tawhid",
+        "Submission",
+        "Sincerity",
+        "Remembrance"
+      ],
+      "aliases": [
+        "asbahna ala fitratil islam",
+        "kalimatil ikhlas",
+        "millati abina ibrahim",
+        "subah",
+        "morning dua",
+        "સવાર",
+        "صبح",
+        "सुबह"
+      ],
+      "source": null,
+      "sourceStatus": "not-recorded",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "ઇસ્લામની ફિતરત પર સવાર",
+          "meaning": "અમે ઇસ્લામની મૂળ ફિતરત પર, નિષ્ઠાપૂર્વક એક અલ્લાહને માનવાના કલિમા પર, અમારા નબી મુહમ્મદના દીન પર અને અમારા પૂર્વજ ઇબ્રાહીમના માર્ગ પર સવાર કરી. તેઓ એક અલ્લાહ તરફ વળેલા, સમર્પિત હતા અને મુશ્રિકોમાંથી ન હતા."
+        },
+        "ur": {
+          "title": "اسلام کی فطرت پر صبح",
+          "meaning": "ہم نے اسلام کی فطرت، کلمۂ اخلاص، اپنے نبی محمد کے دین اور اپنے جد ابراہیم کی ملت پر صبح کی، جو یکسو اور اللہ کے فرمانبردار تھے اور مشرکوں میں سے نہ تھے۔"
+        },
+        "ar": {
+          "title": "الصباح على فطرة الإسلام",
+          "meaning": "دخلنا الصباح على فطرة الإسلام وكلمة التوحيد الخالص ودين نبينا محمد وملة أبينا إبراهيم، الذي أقبل على الله وحده وأسلم له ولم يكن من المشركين."
+        },
+        "hi": {
+          "title": "इस्लाम की फ़ितरत पर सुबह",
+          "meaning": "हमने इस्लाम की फ़ितरत, इख़्लास के कलिमे, अपने नबी मुहम्मद के दीन और अपने पूर्वज इब्राहीम की मिल्लत पर सुबह की। वे एक अल्लाह की ओर झुके हुए, उसके आज्ञाकारी थे और मुशरिकों में से नहीं थे।"
+        }
+      }
+    },
+    {
+      "id": "other-beneficial-knowledge-rizq-deeds",
+      "category": "other",
+      "kind": "supplication",
+      "title": "Beneficial knowledge, wholesome rizq and accepted deeds",
+      "surah": null,
+      "surahName": null,
+      "ayahStart": null,
+      "ayahEnd": null,
+      "scope": "supplied",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+      "transliteration": "Allahumma inni as'aluka 'ilman nafi'an, wa rizqan tayyiban, wa 'amalan mutaqabbalan.",
+      "transliterationGu": "અલ્લાહુમ્મ ઇન્ની અસ્અલુક ઇલ્મં નાફિઅં, વ રિઝ્કં તય્યિબં, વ અમલં મુતકબ્બલં.",
+      "meaning": "O Allah, I ask You for beneficial knowledge, wholesome provision and deeds that are accepted.",
+      "topics": [
+        "Knowledge",
+        "Learning",
+        "Rizq",
+        "Livelihood",
+        "Good deeds",
+        "Acceptance of deeds",
+        "Righteousness"
+      ],
+      "aliases": [
+        "allahumma inni asaluka ilman nafian",
+        "rizqan tayyiban",
+        "amalan mutaqabbalan",
+        "ilman naafian",
+        "halal rizq",
+        "હલાલ રોજી",
+        "જ્ઞાન",
+        "علم نافع",
+        "رزق طیب",
+        "ज्ञान"
+      ],
+      "source": null,
+      "sourceStatus": "not-recorded",
+      "resources": [],
+      "page": null,
+      "localized": {
+        "gu": {
+          "title": "લાભદાયી જ્ઞાન, પવિત્ર રિઝક અને સ્વીકૃત અમલ",
+          "meaning": "હે અલ્લાહ! હું તમારી પાસે લાભદાયી જ્ઞાન, પવિત્ર અને સારી રોજી તથા સ્વીકારવામાં આવે તેવા અમલ માગું છું."
+        },
+        "ur": {
+          "title": "نفع بخش علم، پاکیزہ رزق اور مقبول عمل",
+          "meaning": "اے اللہ! میں تجھ سے نفع بخش علم، پاکیزہ رزق اور قبول ہونے والا عمل مانگتا ہوں۔"
+        },
+        "ar": {
+          "title": "العلم النافع والرزق الطيب والعمل المقبول",
+          "meaning": "يا الله، أسألك علمًا ينفعني ورزقًا طيبًا وعملًا ترضاه وتتقبله."
+        },
+        "hi": {
+          "title": "लाभदायक ज्ञान, पाकीज़ा रिज़्क़ और क़बूल अमल",
+          "meaning": "ऐ अल्लाह! मैं तुझसे लाभदायक ज्ञान, पाकीज़ा रोज़ी और क़बूल होने वाला अमल माँगता हूँ।"
+        }
+      }
     }
   ],
   "topics": [],
