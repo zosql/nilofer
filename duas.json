@@ -1530,11 +1530,11 @@
         }
       ],
       "transcriptionNote": {
-        "en": "Personal recitation routine: after the concluding salaam, raise hands and recite after prayers except Asr. This timing is a supplied preference, not a claim of a universal prescription. Arabic reconstructed from the supplied transliteration; review before relying on exact wording.",
-        "gu": "વ્યક્તિગત રીત: નમાઝના અંતિમ સલામ પછી હાથ ઊંચા કરીને પઢો, અસ્ર સિવાય. આ આપેલી વ્યક્તિગત રીત છે, સર્વ માટે ફરજિયાત નિયમ નથી. અરબી લખાણ આપેલા ઉચ્ચાર પરથી તૈયાર કર્યું છે; ચોક્કસ શબ્દો તપાસો.",
-        "ur": "ذاتی معمول: نماز کے آخری سلام کے بعد ہاتھ اٹھا کر پڑھیں، عصر کے سوا۔ یہ بتایا گیا ذاتی معمول ہے، عمومی شرعی حکم کا دعویٰ نہیں۔ عربی متن دیے گئے تلفظ سے بنایا گیا ہے؛ اصل الفاظ کی تصدیق کر لیں۔",
-        "ar": "عادة شخصية منقولة: بعد السلام من الصلاة تُرفع اليدان ويُقرأ الدعاء إلا بعد العصر. لا يُقصد بذلك تقرير حكم عام. أُعيدت كتابة العربية من النقل الصوتي، ويُرجى مراجعة دقة الألفاظ.",
-        "hi": "व्यक्तिगत तरीका: नमाज़ के अंतिम सलाम के बाद हाथ उठाकर पढ़ें, अस्र के सिवा। यह बताया गया निजी तरीका है, सार्वभौमिक धार्मिक नियम का दावा नहीं। अरबी पाठ दिए गए उच्चारण से बनाया गया है; सही शब्दों की पुष्टि करें।"
+        "en": "Complete wording confirmed by you. Personal routine: after the concluding salaam, raise hands and recite after prayers except Asr. The full three-part construction and original submission are retained. This timing is your supplied routine, not a universal religious prescription.",
+        "gu": "સંપૂર્ણ દુઆના શબ્દોની તમે ખાતરી આપી છે. વ્યક્તિગત રીત: નમાઝના અંતિમ સલામ પછી હાથ ઊંચા કરીને પઢો, અસ્ર સિવાય. ત્રણેય ભાગ અને મૂળ લખાણ સાચવ્યાં છે. આ સર્વ માટે નક્કી કરેલો નિયમ નથી.",
+        "ur": "آپ نے مکمل دعا کے الفاظ کی تصدیق کی ہے۔ ذاتی معمول: نماز کے آخری سلام کے بعد ہاتھ اٹھا کر پڑھیں، عصر کے سوا۔ تینوں حصے اور اصل متن محفوظ ہیں۔ یہ عمومی شرعی حکم کا دعویٰ نہیں۔",
+        "ar": "أكدتم النص الكامل. العادة الشخصية: بعد السلام من الصلاة تُرفع اليدان ويُقرأ الدعاء إلا بعد العصر. حُفظت الأجزاء الثلاثة والنص الأصلي كاملين. لا يُقصد بذلك تقرير حكم عام.",
+        "hi": "आपने पूरी दुआ के शब्दों की पुष्टि की है। व्यक्तिगत तरीका: नमाज़ के अंतिम सलाम के बाद हाथ उठाकर पढ़ें, अस्र के सिवा। तीनों भाग और पूरा मूल पाठ सुरक्षित हैं। यह सार्वभौमिक धार्मिक नियम का दावा नहीं।"
       },
       "sourceStatus": "transcribed-from-user",
       "category": "other",
@@ -1553,9 +1553,8 @@
         "preservation": "verbatim"
       },
       "editorialReview": {
-        "status": "approval-needed",
+        "status": "user-approved",
         "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
-        "unresolved": "asalokal min; wazuzobika; waastaizubika (provisional Arabic readings)",
         "reviewClarification": {
           "summary": "No substantive contradiction identified. Pending confirmation concerns phonetic transcription only.",
           "readings": [
@@ -1572,7 +1571,11 @@
               "arabic": "وَأَسْتَعِيذُ بِكَ"
             }
           ]
-        }
+        },
+        "proposalApproved": true,
+        "approvalNote": "User explicitly confirmed the complete post-salaam dua as presented, with its full construction and original submission retained. Confirmation establishes intended wording, not independent source authentication.",
+        "approvedArabic": "اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ، تَوَكَّلْتُ وَإِلَيْكَ أُنِيبُ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ كُلِّ خَيْرٍ أَحَاطَ بِهِ عِلْمُكَ، وَأَعُوذُ بِكَ مِنْ كُلِّ شَرٍّ أَحَاطَ بِهِ عِلْمُكَ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ عَافِيَتَكَ فِي أُمُورِي كُلِّهَا، وَأَسْتَعِيذُ بِكَ مِنْ خِزْيِ الدُّنْيَا وَمِنْ عَذَابِ الْآخِرَةِ، إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+        "resolvedFrom": "asalokal min; wazuzobika; waastaizubika (provisional Arabic readings)"
       }
     },
     {
