@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "entries": [
     {
       "id": "17-24-dua",
@@ -773,7 +773,16 @@
           "id": "pain",
           "order": 1
         }
-      ]
+      ],
+      "originalSubmission": {
+        "text": "أعوذ بالله وقدرته من شر ما أجد وأحاذر",
+        "script": "ar",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "wording-preserved",
+        "method": "Compared original Arabic letters and order, ignoring spacing, punctuation and diacritics; linguistic review of meanings."
+      }
     },
     {
       "id": "other-return-from-journey",
@@ -788,7 +797,7 @@
       "arabic": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ\nآيِبُونَ تَائِبُونَ عَابِدُونَ سَاجِدُونَ لِرَبِّنَا حَامِدُونَ\nصَدَقَ اللَّهُ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
       "transliteration": "La ilaha illallahu wahdahu la sharika lahu, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir.\nAyibuna ta'ibuna 'abiduna sajiduna li-rabbina hamidun.\nSadaqallahu wa'dahu wa nasara 'abdahu wa hazamal-ahzaba wahdahu.",
       "transliterationGu": "લા ઇલાહ ઇલ્લલ્લાહુ વહ્દહૂ લા શરીક લહૂ, લહુલ્ મુલ્કુ વ લહુલ્ હમ્દુ વ હુવ અલા કુલ્લિ શય્ઇન્ કદીર.\nઆયિબૂના તાઇબૂના આબિદૂના સાજિદૂના લિરબ્બિના હામિદૂન.\nસદકલ્લાહુ વઅદહૂ વ નસર અબ્દહૂ વ હઝમલ્ અહ્ઝાબ વહ્દહૂ.",
-      "meaning": "There is no deity worthy of worship except Allah alone, without partner. His is sovereignty and praise, and He has power over everything. We return, repenting, worshipping, prostrating and praising our Lord. Allah fulfilled His promise, helped His servant and defeated the confederates alone.",
+      "meaning": "There is no deity worthy of worship except Allah alone, without partner. His is sovereignty, and His is praise, and He has power over everything. We return, repenting, worshipping, prostrating and praising our Lord. Allah fulfilled His promise, helped His servant and defeated the confederates alone.",
       "topics": [
         "Travel",
         "Gratitude",
@@ -813,19 +822,19 @@
       "localized": {
         "gu": {
           "title": "મુસાફરીથી પરત ફરતાં શુક્ર",
-          "meaning": "એકલા અલ્લાહ સિવાય કોઈ ઇબાદતને લાયક નથી; તેમનો કોઈ ભાગીદાર નથી. રાજ્ય અને પ્રશંસા તેમના જ છે અને તેઓ દરેક વસ્તુ પર શક્તિમાન છે. અમે પાછા ફરીએ છીએ, તૌબા કરીએ છીએ, ઇબાદત અને સજદા કરીએ છીએ અને અમારા રબની પ્રશંસા કરીએ છીએ. અલ્લાહે પોતાનું વચન સાચું કર્યું, પોતાના બંદાને મદદ કરી અને એકલાએ વિરોધી જૂથોને હરાવ્યાં."
+          "meaning": "એકલા અલ્લાહ સિવાય કોઈ ઇબાદતને લાયક નથી; તેમનો કોઈ ભાગીદાર નથી. સર્વ સત્તા તેમની જ છે અને સર્વ પ્રશંસા તેમની જ છે અને તેઓ દરેક વસ્તુ પર શક્તિમાન છે. અમે પાછા ફરીએ છીએ, તૌબા કરીએ છીએ, ઇબાદત અને સજદા કરીએ છીએ અને અમારા રબની પ્રશંસા કરીએ છીએ. અલ્લાહે પોતાનું વચન સાચું કર્યું, પોતાના બંદાને મદદ કરી અને એકલાએ વિરોધી જૂથોને હરાવ્યાં."
         },
         "ur": {
           "title": "سفر سے واپسی پر شکر",
-          "meaning": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں۔ بادشاہی اور حمد اسی کے لیے ہے اور وہ ہر چیز پر قادر ہے۔ ہم واپس آنے والے، توبہ کرنے والے، عبادت اور سجدہ کرنے والے اور اپنے رب کی حمد کرنے والے ہیں۔ اللہ نے اپنا وعدہ سچا کیا، اپنے بندے کی مدد کی اور اکیلے ہی مخالف لشکروں کو شکست دی۔"
+          "meaning": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں۔ بادشاہی اسی کی ہے اور حمد اسی کے لیے ہے اور وہ ہر چیز پر قادر ہے۔ ہم واپس آنے والے، توبہ کرنے والے، عبادت اور سجدہ کرنے والے اور اپنے رب کی حمد کرنے والے ہیں۔ اللہ نے اپنا وعدہ سچا کیا، اپنے بندے کی مدد کی اور اکیلے ہی مخالف لشکروں کو شکست دی۔"
         },
         "ar": {
           "title": "ذكر العودة من السفر",
-          "meaning": "لا معبود بحق إلا الله وحده بلا شريك، له الملك والثناء وهو قادر على كل شيء. نعود تائبين عابدين ساجدين حامدين ربنا. أنجز الله وعده ونصر عبده وهزم الأحزاب وحده."
+          "meaning": "لا معبود بحق إلا الله وحده بلا شريك، له الملك وله الثناء وهو قادر على كل شيء. نعود تائبين عابدين ساجدين حامدين ربنا. أنجز الله وعده ونصر عبده وهزم الأحزاب وحده."
         },
         "hi": {
           "title": "यात्रा से लौटते समय शुक्र",
-          "meaning": "अल्लाह के सिवा कोई इबादत के लायक़ नहीं। वह अकेला है, उसका कोई साझी नहीं। बादशाही और प्रशंसा उसी की है और वह हर चीज़ पर क़ादिर है। हम लौटने वाले, तौबा करने वाले, इबादत और सज्दा करने वाले और अपने रब की प्रशंसा करने वाले हैं। अल्लाह ने अपना वादा पूरा किया, अपने बंदे की मदद की और अकेले ही विरोधी दलों को हराया।"
+          "meaning": "अल्लाह के सिवा कोई इबादत के लायक़ नहीं। वह अकेला है, उसका कोई साझी नहीं। बादशाही उसी की है और प्रशंसा उसी के लिए है और वह हर चीज़ पर क़ादिर है। हम लौटने वाले, तौबा करने वाले, इबादत और सज्दा करने वाले और अपने रब की प्रशंसा करने वाले हैं। अल्लाह ने अपना वादा पूरा किया, अपने बंदे की मदद की और अकेले ही विरोधी दलों को हराया।"
         }
       },
       "situations": [
@@ -833,7 +842,16 @@
           "id": "return-travel",
           "order": 1
         }
-      ]
+      ],
+      "originalSubmission": {
+        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ  وَحْدَهُ لاَ شَرِيكَ لَهُ  لَهُ الْمُلْكُ  وَلَهُ الْحَمْدُ  وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ آيِبُونَ  تَائِبُونَ  عَابِدُونَ  سَاجِدُونَ  لِرَبِّنَا حَامِدُونَ  صَدَقَ اللَّهُ وَعْدَهُ  وَنَصَرَ عَبْدَهُ  وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+        "script": "ar",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "wording-preserved",
+        "method": "Compared original Arabic letters and order, ignoring spacing, punctuation and diacritics; linguistic review of meanings."
+      }
     },
     {
       "id": "other-health-hearing-vision",
@@ -848,7 +866,7 @@
       "arabic": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لاَ إِلَهَ إِلاَّ أَنْتَ\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ لاَ إِلَهَ إِلاَّ أَنْتَ",
       "transliteration": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi basari, la ilaha illa anta.\nAllahumma inni a'udhu bika minal-kufri wal-faqri. Allahumma inni a'udhu bika min 'adhabil-qabri, la ilaha illa anta.",
       "transliterationGu": "અલ્લાહુમ્મ આફિની ફી બદની, અલ્લાહુમ્મ આફિની ફી સમ્ઈ, અલ્લાહુમ્મ આફિની ફી બસરી, લા ઇલાહ ઇલ્લા અન્ત.\nઅલ્લાહુમ્મ ઇન્ની અઊઝુ બિક મિનલ્ કુફ્રિ વલ્ ફક્રિ. અલ્લાહુમ્મ ઇન્ની અઊઝુ બિક મિન્ અઝાબિલ્ કબ્રિ, લા ઇલાહ ઇલ્લા અન્ત.",
-      "meaning": "O Allah, grant me well-being in my body, hearing and sight. There is no deity worthy of worship except You. O Allah, I seek refuge in You from disbelief and poverty, and from the punishment of the grave. There is no deity worthy of worship except You.",
+      "meaning": "O Allah, grant me well-being in my body. O Allah, grant me well-being in my hearing. O Allah, grant me well-being in my sight. There is no deity worthy of worship except You.\nO Allah, I seek refuge in You from disbelief and poverty. O Allah, I seek refuge in You from the punishment of the grave. There is no deity worthy of worship except You.",
       "topics": [
         "Health",
         "Hearing",
@@ -882,20 +900,29 @@
       "localized": {
         "gu": {
           "title": "શરીર, સાંભળવાની અને જોવાની શક્તિની સલામતી",
-          "meaning": "હે અલ્લાહ! મારા શરીરમાં, સાંભળવાની શક્તિમાં અને દૃષ્ટિમાં સલામતી આપો. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી. હે અલ્લાહ! કુફ્ર અને ગરીબીથી તથા કબરની સજાથી તમારી પનાહ માગું છું. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી."
+          "meaning": "હે અલ્લાહ! મારા શરીરમાં આફિયત આપો. હે અલ્લાહ! મારી સાંભળવાની શક્તિમાં આફિયત આપો. હે અલ્લાહ! મારી દૃષ્ટિમાં આફિયત આપો. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી.\nહે અલ્લાહ! હું કુફ્ર અને ગરીબીથી તમારી પનાહ માગું છું. હે અલ્લાહ! હું કબરની સજાથી તમારી પનાહ માગું છું. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી."
         },
         "ur": {
           "title": "جسم، سماعت اور بصارت کی عافیت",
-          "meaning": "اے اللہ! میرے جسم، میری سماعت اور میری بصارت میں عافیت عطا فرما۔ تیرے سوا کوئی معبود نہیں۔ اے اللہ! میں کفر اور فقر سے اور عذابِ قبر سے تیری پناہ مانگتا ہوں۔ تیرے سوا کوئی معبود نہیں۔"
+          "meaning": "اے اللہ! میرے جسم میں عافیت عطا فرما۔ اے اللہ! میری سماعت میں عافیت عطا فرما۔ اے اللہ! میری بصارت میں عافیت عطا فرما۔ تیرے سوا کوئی معبود نہیں۔\nاے اللہ! میں کفر اور فقر سے تیری پناہ مانگتا ہوں۔ اے اللہ! میں عذابِ قبر سے تیری پناہ مانگتا ہوں۔ تیرے سوا کوئی معبود نہیں۔"
         },
         "ar": {
           "title": "العافية في البدن والسمع والبصر",
-          "meaning": "يا الله، ارزقني العافية في جسمي وسمعي وبصري، لا معبود بحق إلا أنت. أستجير بك من الكفر والفقر وعذاب القبر، لا معبود بحق إلا أنت."
+          "meaning": "يا الله، ارزقني العافية في جسمي. يا الله، ارزقني العافية في سمعي. يا الله، ارزقني العافية في بصري. لا معبود بحق إلا أنت.\nيا الله، أستجير بك من الكفر والفقر. يا الله، أستجير بك من عذاب القبر. لا معبود بحق إلا أنت."
         },
         "hi": {
           "title": "शरीर, सुनने और देखने की आफ़ियत",
-          "meaning": "ऐ अल्लाह! मेरे शरीर, सुनने और देखने की शक्ति में आफ़ियत दे। तेरे सिवा कोई इबादत के लायक़ नहीं। ऐ अल्लाह! मैं कुफ़्र, ग़रीबी और क़ब्र के अज़ाब से तेरी पनाह माँगता हूँ। तेरे सिवा कोई इबादत के लायक़ नहीं।"
+          "meaning": "ऐ अल्लाह! मेरे शरीर में आफ़ियत दे। ऐ अल्लाह! मेरी सुनने की शक्ति में आफ़ियत दे। ऐ अल्लाह! मेरी देखने की शक्ति में आफ़ियत दे। तेरे सिवा कोई इबादत के लायक़ नहीं।\nऐ अल्लाह! मैं कुफ़्र और ग़रीबी से तेरी पनाह माँगता हूँ। ऐ अल्लाह! मैं क़ब्र के अज़ाब से तेरी पनाह माँगता हूँ। तेरे सिवा कोई इबादत के लायक़ नहीं।"
         }
+      },
+      "originalSubmission": {
+        "text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لاَ إِلَهَ إِلاَّ أَنْتَ ‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ  لاَ إِلَهَ إِلاَّ أَنْتَ",
+        "script": "ar",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "wording-preserved",
+        "method": "Compared original Arabic letters and order, ignoring spacing, punctuation and diacritics; linguistic review of meanings."
       }
     },
     {
@@ -1007,6 +1034,15 @@
           "title": "क़ुरआन मेरे दिल की बहार बने",
           "meaning": "ऐ अल्लाह! क़ुरआन को मेरे दिल की बहार, मेरे सीने का नूर, मेरे दुख का निवारण और मेरी चिंता दूर करने वाला बना।"
         }
+      },
+      "originalSubmission": {
+        "text": "اللَّهُمَّ اجْعَلِ القُرْآنَ رَبِيعَ قَلْبِي  وَنُورَ صَدْرِي  وَجَلَاءَ حُزْنِي  وَذَهَابَ هَمِّي",
+        "script": "ar",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "wording-preserved",
+        "method": "Compared original Arabic letters and order, ignoring spacing, punctuation and diacritics; linguistic review of meanings."
       }
     },
     {
@@ -1061,6 +1097,15 @@
           "title": "अपने ऊपर किए ज़ुल्म की माफ़ी",
           "meaning": "ऐ अल्लाह! मैंने अपने ऊपर बहुत ज़ुल्म किया है और तेरे सिवा कोई गुनाह माफ़ नहीं करता। मुझे अपनी ओर से मग़फ़िरत दे और मुझ पर रहम कर। बेशक तू बहुत माफ़ करने वाला, अत्यंत दयालु है।"
         }
+      },
+      "originalSubmission": {
+        "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+        "script": "ar",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "wording-preserved",
+        "method": "Compared original Arabic letters and order, ignoring spacing, punctuation and diacritics; linguistic review of meanings."
       }
     },
     {
@@ -1103,20 +1148,29 @@
       "localized": {
         "gu": {
           "title": "અલ્લાહના નિર્ણય પછી સંતોષ",
-          "meaning": "હે અલ્લાહ! તમારા નિર્ણય પછી તેનાથી રાજી રહેવાની શક્તિ હું તમારી પાસે માગું છું."
+          "meaning": "હે અલ્લાહ! તમારા નિર્ણય પછી તેનાથી રાજી રહેવાનો સંતોષ હું તમારી પાસે માગું છું."
         },
         "ur": {
           "title": "اللہ کے فیصلے کے بعد رضا",
-          "meaning": "اے اللہ! میں تجھ سے تیرے فیصلے کے بعد اس پر راضی رہنے کی توفیق مانگتا ہوں۔"
+          "meaning": "اے اللہ! میں تجھ سے تیرے فیصلے کے بعد رضا مانگتا ہوں۔"
         },
         "ar": {
           "title": "الرضا بعد القضاء",
-          "meaning": "يا الله، أسألك أن ترزقني الرضا بعد وقوع ما قضيت."
+          "meaning": "يا الله، أسألك الرضا بعد وقوع قضائك."
         },
         "hi": {
           "title": "अल्लाह के फ़ैसले के बाद संतोष",
-          "meaning": "ऐ अल्लाह! मैं तुझसे तेरे फ़ैसले के बाद उस पर राज़ी रहने की तौफ़ीक़ माँगता हूँ।"
+          "meaning": "ऐ अल्लाह! मैं तुझसे तेरे फ़ैसले के बाद रज़ा (संतोष) माँगता हूँ।"
         }
+      },
+      "originalSubmission": {
+        "text": "اللَّهمَّ إنِّي أسألُكَ الرِّضا بعدَ القضاءِ",
+        "script": "ar",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "wording-preserved",
+        "method": "Compared original Arabic letters and order, ignoring spacing, punctuation and diacritics; linguistic review of meanings."
       }
     },
     {
@@ -1178,7 +1232,16 @@
           "id": "morning",
           "order": 1
         }
-      ]
+      ],
+      "originalSubmission": {
+        "text": "أَصْبَحْنَا عَلَىٰ فِطْرَةِ الْإِسْلَامِ  وَعَلَىٰ كَلِمَةِ الْإِخْلَاصِ  وَعَلَىٰ دِيْنِ نَبِيِّنَا مُحَمَّدٍ  وَعَلَىٰ مِلَّةِ أَبِيْنَا إِبْرَاهِيْمَ  حَنِيْفًا  مُّسْلِمًا  وَّمَا كَانَ مِنَ الْمُشْرِكِيْنَ",
+        "script": "ar",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "wording-preserved",
+        "method": "Compared original Arabic letters and order, ignoring spacing, punctuation and diacritics; linguistic review of meanings."
+      }
     },
     {
       "id": "other-beneficial-knowledge-rizq-deeds",
@@ -1236,6 +1299,15 @@
           "title": "लाभदायक ज्ञान, पाकीज़ा रिज़्क़ और क़बूल अमल",
           "meaning": "ऐ अल्लाह! मैं तुझसे लाभदायक ज्ञान, पाकीज़ा रोज़ी और क़बूल होने वाला अमल माँगता हूँ।"
         }
+      },
+      "originalSubmission": {
+        "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا  وَرِزْقًا طَيِّبًا  وَعَمَلًا مُتَقَبَّلًا",
+        "script": "ar",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "wording-preserved",
+        "method": "Compared original Arabic letters and order, ignoring spacing, punctuation and diacritics; linguistic review of meanings."
       }
     },
     {
@@ -1285,11 +1357,11 @@
         }
       ],
       "transcriptionNote": {
-        "en": "The supplied phrase “Wataqqabbal min az” is unclear. It is not included in the recitation text pending confirmation.",
-        "gu": "આપેલા “Wataqqabbal min az” શબ્દો અસ્પષ્ટ છે. ખાતરી થાય ત્યાં સુધી તે દુઆના લખાણમાં ઉમેર્યા નથી.",
-        "ur": "دیے گئے الفاظ “Wataqqabbal min az” واضح نہیں ہیں۔ تصدیق تک انہیں دعا کے متن میں شامل نہیں کیا گیا۔",
-        "ar": "العبارة المنقولة «Wataqqabbal min az» غير واضحة، ولم تُدرج في نص الدعاء حتى يتأكد لفظها.",
-        "hi": "दिए गए शब्द “Wataqqabbal min az” स्पष्ट नहीं हैं। पुष्टि तक उन्हें दुआ के पाठ में नहीं जोड़ा गया है।"
+        "en": "The full original, including “Wataqqabbal min az”, is shown below. The Arabic above is a partial transcription awaiting approval. Possible intended wording: وَتَقَبَّلْ مِنَّا (and accept from us). Not inserted without approval.",
+        "gu": "“Wataqqabbal min az” સહિત આખું મૂળ લખાણ નીચે છે. ઉપરનું અરબી લખાણ અધૂરું છે અને ખાતરી બાકી છે. સંભવિત શબ્દો: وَتَقَبَّلْ مِنَّا (અને અમારી પાસેથી સ્વીકારો). મંજૂરી વગર ઉમેર્યા નથી.",
+        "ur": "“Wataqqabbal min az” سمیت مکمل اصل نیچے موجود ہے۔ اوپر کا عربی متن جزوی ہے اور تصدیق باقی ہے۔ ممکنہ الفاظ: وَتَقَبَّلْ مِنَّا (اور ہم سے قبول فرما)۔ منظوری کے بغیر شامل نہیں کیے۔",
+        "ar": "النص الأصلي الكامل، بما فيه «Wataqqabbal min az»، محفوظ أدناه. النص العربي أعلاه جزئي بانتظار التأكيد. الاحتمال: وَتَقَبَّلْ مِنَّا. لم تُدرج العبارة دون موافقة.",
+        "hi": "“Wataqqabbal min az” सहित पूरा मूल पाठ नीचे है। ऊपर अरबी पाठ आंशिक है और पुष्टि बाकी है। संभावित शब्द: وَتَقَبَّلْ مِنَّا (और हमसे क़बूल कर)। मंज़ूरी के बिना नहीं जोड़े हैं।"
       },
       "sourceStatus": "transcribed-from-user",
       "category": "other",
@@ -1301,7 +1373,19 @@
       "scope": "supplied",
       "source": null,
       "resources": [],
-      "page": null
+      "page": null,
+      "originalSubmission": {
+        "text": "Allahumma, laka sumnaa, wabika aamanna,  wa 'ala rizqika aftarnaa\n\nWataqqabbal min az",
+        "script": "latin",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "approval-needed",
+        "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
+        "unresolved": "Wataqqabbal min az",
+        "proposedArabic": "وَتَقَبَّلْ مِنَّا",
+        "proposalApproved": false
+      }
     },
     {
       "id": "other-iftar-thirst-gone",
@@ -1349,11 +1433,11 @@
         }
       ],
       "transcriptionNote": {
-        "en": "The supplied ending “in shā'-Allāh wa taala” has been rendered as in shā' Allāhu taʿālā (if Allah, the Exalted, wills); the standalone honorific was normalized.",
-        "gu": "આપેલા અંતિમ શબ્દોને ઇન શા અલ્લાહુ તઆલા તરીકે લખ્યા છે (જો મહાન અલ્લાહ ઇચ્છે).",
-        "ur": "دیے گئے آخری الفاظ کو ان شاء اللہ تعالیٰ (اگر اللہ تعالیٰ چاہے) کے طور پر لکھا گیا ہے۔",
-        "ar": "كُتبت الخاتمة بصيغة «إن شاء الله تعالى» لتوضيح اللفظ المنقول.",
-        "hi": "दिए गए अंतिम शब्दों को इंशा अल्लाहु तआला (अगर अल्लाह चाहे) के रूप में लिखा गया है।"
+        "en": "Your exact ending “in shā'-Allāh wa taala” is retained below. The displayed Arabic is a provisional reading (إِنْ شَاءَ اللَّهُ تَعَالَى); the supplied wa has not been resolved. Please confirm whether it belongs in the recited wording.",
+        "gu": "આપેલા અંતિમ શબ્દો “in shā'-Allāh wa taala” નીચે સાચવ્યા છે. ઉપરનું અરબી અત્યારે સંભવિત વાંચન છે (إِنْ شَاءَ اللَّهُ تَعَالَى). આપેલા wa ની ખાતરી બાકી છે.",
+        "ur": "اصل آخری الفاظ “in shā'-Allāh wa taala” نیچے محفوظ ہیں۔ اوپر عربی عارضی قراءت ہے (إِنْ شَاءَ اللَّهُ تَعَالَى)۔ دیے گئے wa کی تصدیق باقی ہے۔",
+        "ar": "الخاتمة الأصلية «in shā'-Allāh wa taala» محفوظة أدناه. العربية المعروضة قراءة مؤقتة (إِنْ شَاءَ اللَّهُ تَعَالَى)، ولم يُحسم لفظ الواو.",
+        "hi": "मूल अंतिम शब्द “in shā'-Allāh wa taala” नीचे सुरक्षित हैं। ऊपर अरबी अस्थायी पाठ है (إِنْ شَاءَ اللَّهُ تَعَالَى)। दिए गए wa की पुष्टि बाकी है।"
       },
       "sourceStatus": "transcribed-from-user",
       "category": "other",
@@ -1365,7 +1449,19 @@
       "scope": "supplied",
       "source": null,
       "resources": [],
-      "page": null
+      "page": null,
+      "originalSubmission": {
+        "text": "Dhahaba al-ẓama'u  wa-btallati al-'urūq  wa thabata al-ajru  in shā'-Allāh wa taala",
+        "script": "latin",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "approval-needed",
+        "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
+        "unresolved": "in shā'-Allāh wa taala",
+        "proposedArabic": "إِنْ شَاءَ اللَّهُ تَعَالَى",
+        "proposalApproved": false
+      }
     },
     {
       "id": "other-after-salah-forgiveness-wellbeing",
@@ -1404,7 +1500,7 @@
       "localized": {
         "gu": {
           "title": "નમાઝ પછી માફી, ભલાઈ અને આફિયત",
-          "meaning": "હે અલ્લાહ! મેં અગાઉ કરેલું અને પાછળ રાખેલું, છુપાવેલું અને જાહેર કરેલું તથા જે તમે મારાથી વધુ જાણો છો, તે બધું માફ કરો. તમે આગળ લાવનાર અને પાછળ રાખનાર છો. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી. મેં તમારા પર ભરોસો રાખ્યો અને તમારી તરફ પાછો વળું છું. હે અલ્લાહ! તમારા જ્ઞાનમાં સમાવિષ્ટ દરેક ભલાઈ માગું છું અને દરેક બુરાઈથી તમારી પનાહ માગું છું. હે અલ્લાહ! મારા બધા કાર્યોમાં તમારી તરફથી આફિયત માગું છું અને દુનિયાની બદનામી તથા આખિરતની સજાથી તમારી પનાહ માગું છું. ખરેખર તમે દરેક વસ્તુ પર શક્તિમાન છો."
+          "meaning": "હે અલ્લાહ! મેં અગાઉ કરેલું અને પાછળ રાખેલું, છુપાવેલું અને જાહેર કરેલું તથા જે તમે મારાથી વધુ જાણો છો, તે બધું માફ કરો. તમે આગળ લાવનાર અને પાછળ રાખનાર છો. તમારા સિવાય કોઈ ઇબાદતને લાયક નથી. મેં તમારા પર ભરોસો રાખ્યો અને તમારી તરફ પાછો વળું છું. હે અલ્લાહ! તમારા જ્ઞાનમાં સમાવિષ્ટ દરેક ભલાઈ માગું છું અને તમારા જ્ઞાનમાં સમાવિષ્ટ દરેક બુરાઈથી તમારી પનાહ માગું છું. હે અલ્લાહ! મારા બધા કાર્યોમાં તમારી તરફથી આફિયત માગું છું અને દુનિયાની બદનામી તથા આખિરતની સજાથી તમારી પનાહ માગું છું. ખરેખર તમે દરેક વસ્તુ પર શક્તિમાન છો."
         },
         "ur": {
           "title": "نماز کے بعد مغفرت، خیر اور عافیت",
@@ -1412,7 +1508,7 @@
         },
         "ar": {
           "title": "بعد الصلاة: المغفرة والخير والعافية",
-          "meaning": "يا الله، اغفر لي ما سبق مني وما أخرت، وما أخفيت وما أظهرت، وما تعلمه عني أكثر مني. أنت الذي تقدّم وتؤخّر، لا معبود بحق إلا أنت، عليك اعتمدت وإليك أرجع. أسألك كل خير يعلمه علمك المحيط وأستجير بك من كل شر يعلمه علمك المحيط. وأسألك العافية في جميع شؤوني والحماية من ذل الدنيا وعذاب الآخرة، فأنت قادر على كل شيء."
+          "meaning": "يا الله، اغفر لي ما سبق مني وما أخرت، وما أخفيت وما أظهرت، وما تعلمه عني أكثر مني. أنت الذي تقدّم وتؤخّر، لا معبود بحق إلا أنت، عليك اعتمدت وإليك أرجع. يا الله، أسألك كل خير يعلمه علمك المحيط وأستجير بك من كل شر يعلمه علمك المحيط. يا الله، أسألك العافية في جميع شؤوني والحماية من ذل الدنيا وعذاب الآخرة، فأنت قادر على كل شيء."
         },
         "hi": {
           "title": "नमाज़ के बाद माफ़ी, भलाई और आफ़ियत",
@@ -1442,7 +1538,17 @@
       "scope": "supplied",
       "source": null,
       "resources": [],
-      "page": null
+      "page": null,
+      "originalSubmission": {
+        "text": "Allāhumma ighfir lī mā qaddamtu wa-mā akhhartu wa-mā asrartu wa-mā a'lantu wama  anta alamu bihiminni ant\nal-muqaddimu  wa-anta al-muʾakhkhiru  la illaha illa anta tawakalltu wa ilaika unneeb allahumma inni asalokal min kulli khayrin ahatabihi ilmuk wazuzobika min kulli shariin ahata bihi ilmuk allahumma inni asalokal aafiyatika fee ummuri kullihaa waastaizubika min khizzidunniya wa min azaabeel akheerati innaka 'alā kulli shay'in qadīr",
+        "script": "latin",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "approval-needed",
+        "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
+        "unresolved": "asalokal min; wazuzobika; waastaizubika (provisional Arabic readings)"
+      }
     },
     {
       "id": "other-after-salah-sajda",
@@ -1523,6 +1629,16 @@
           "title": "नमाज़ के बाद सज्दा और सलवात",
           "meaning": "मेरे चेहरे ने उस ज़ात को सज्दा किया जिसने उसे पैदा किया, रूप दिया और सुनने व देखने की शक्ति दी। ऐ अल्लाह! हर अपमानित को इज़्ज़त देने वाले, मुहम्मद पर ऐसी रहमत भेज जो तुझे शोभा दे और जिसके वे तेरी कृपा से हक़दार हैं। तेरी रहमतें उन सब पर हों। (अंतिम भाग का अर्थ प्रारंभिक है।)"
         }
+      },
+      "originalSubmission": {
+        "text": "sajada wajhi lilladhi khalaqahu wa sawwarahu wa shaqqa sam'ahu wa basarahu allahumma ya muiz kulli dhalilin salil ala muhammadin kama anta ahlahu wa hum Bika ahalahu salwatuka alaihim ajmaeen",
+        "script": "latin",
+        "preservation": "verbatim"
+      },
+      "editorialReview": {
+        "status": "approval-needed",
+        "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
+        "unresolved": "kama anta ahlahu wa hum Bika ahalahu; plural reference and vocalization"
       }
     }
   ],
@@ -1555,7 +1671,12 @@
         "રમઝાન",
         "افطار",
         "रोज़ा खोलना"
-      ]
+      ],
+      "originalSubmission": {
+        "text": "Allahumma, laka sumnaa, wabika aamanna,  wa 'ala rizqika aftarnaa\n\nWataqqabbal min az\nDhahaba al-ẓama'u  wa-btallati al-'urūq  wa thabata al-ajru  in shā'-Allāh wa taala",
+        "script": "latin",
+        "preservation": "verbatim"
+      }
     },
     {
       "id": "after-salah",
@@ -1637,5 +1758,12 @@
         "दर्द"
       ]
     }
-  ]
+  ],
+  "editorialPolicy": {
+    "original": "Retain full verbatim supplied text, including repetitions and uncertain fragments; never silently delete or replace.",
+    "arabic": "Only correct spelling, punctuation, diacritics, grammar where intended wording is clear; keep construction, order, pronouns, and repetitions. Unclear substantive changes require explicit approval.",
+    "meaning": "Translate each clause in order, retain repetitions, label tentative meanings.",
+    "source": "Linguistic review is distinct from source attribution. Do not require a published match of a composite non-Quranic dua. Never claim independent authentication without evidence.",
+    "quran": "Verified Quranic text and user-supplied variants must remain distinct."
+  }
 }
