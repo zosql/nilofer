@@ -1313,10 +1313,10 @@
     {
       "id": "other-iftar-fasting",
       "title": "Breaking the fast with Allah's provision",
-      "arabic": "اللَّهُمَّ لَكَ صُمْنَا وَبِكَ آمَنَّا وَعَلَى رِزْقِكَ أَفْطَرْنَا",
-      "transliteration": "Allahumma laka sumna, wa bika amanna, wa 'ala rizqika aftarna.",
-      "transliterationGu": "અલ્લાહુમ્મ લક સુમ્ના, વ બિક આમન્ના, વ અલા રિઝ્કિક અફ્તરના.",
-      "meaning": "O Allah, for You we fasted, in You we believed, and with Your provision we broke our fast.",
+      "arabic": "اللَّهُمَّ لَكَ صُمْنَا وَبِكَ آمَنَّا وَعَلَى رِزْقِكَ أَفْطَرْنَا وَتَقَبَّلْ مِنَّا",
+      "transliteration": "Allahumma laka sumna, wa bika amanna, wa 'ala rizqika aftarna, wa taqabbal minna.",
+      "transliterationGu": "અલ્લાહુમ્મ લક સુમ્ના, વ બિક આમન્ના, વ અલા રિઝ્કિક અફ્તરના, વ તકબ્બલ્ મિન્ના.",
+      "meaning": "O Allah, for You we fasted, in You we believed, and with Your provision we broke our fast. And accept from us.",
       "topics": [
         "Fasting",
         "Ramadan",
@@ -1330,24 +1330,28 @@
         "wabika aamanna",
         "ala rizqika aftarna",
         "iftar dua",
-        "અલ્લાહુમ્મ લક સુમ્ના"
+        "અલ્લાહુમ્મ લક સુમ્ના",
+        "Wataqqabbal min az",
+        "wa taqabbal minna",
+        "وتقبل منا",
+        "વ તકબ્બલ મિન્ના"
       ],
       "localized": {
         "gu": {
           "title": "અલ્લાહના રિઝકથી રોઝો ખોલવો",
-          "meaning": "હે અલ્લાહ! અમે તમારા માટે રોઝો રાખ્યો, તમારા પર ઈમાન લાવ્યા અને તમારા આપેલા રિઝકથી રોઝો ખોલ્યો."
+          "meaning": "હે અલ્લાહ! અમે તમારા માટે રોઝો રાખ્યો, તમારા પર ઈમાન લાવ્યા અને તમારા આપેલા રિઝકથી રોઝો ખોલ્યો. અને અમારી પાસેથી સ્વીકારો."
         },
         "ur": {
           "title": "اللہ کے رزق سے افطار",
-          "meaning": "اے اللہ! ہم نے تیرے لیے روزہ رکھا، تجھ پر ایمان لائے اور تیرے رزق سے افطار کیا۔"
+          "meaning": "اے اللہ! ہم نے تیرے لیے روزہ رکھا، تجھ پر ایمان لائے اور تیرے رزق سے افطار کیا۔ اور ہم سے قبول فرما۔"
         },
         "ar": {
           "title": "الإفطار برزق الله",
-          "meaning": "يا الله، صمنا لأجلك وآمنا بك وأفطرنا بما رزقتنا."
+          "meaning": "يا الله، صمنا لأجلك وآمنا بك وأفطرنا بما رزقتنا، وتقبّل منا."
         },
         "hi": {
           "title": "अल्लाह के रिज़्क़ से रोज़ा खोलना",
-          "meaning": "ऐ अल्लाह! हमने तेरे लिए रोज़ा रखा, तुझ पर ईमान लाए और तेरे दिए रिज़्क़ से रोज़ा खोला।"
+          "meaning": "ऐ अल्लाह! हमने तेरे लिए रोज़ा रखा, तुझ पर ईमान लाए और तेरे दिए रिज़्क़ से रोज़ा खोला। और हमसे क़बूल कर।"
         }
       },
       "situations": [
@@ -1357,11 +1361,11 @@
         }
       ],
       "transcriptionNote": {
-        "en": "The full original, including “Wataqqabbal min az”, is shown below. The Arabic above is a partial transcription awaiting approval. Possible intended wording: وَتَقَبَّلْ مِنَّا (and accept from us). Not inserted without approval.",
-        "gu": "“Wataqqabbal min az” સહિત આખું મૂળ લખાણ નીચે છે. ઉપરનું અરબી લખાણ અધૂરું છે અને ખાતરી બાકી છે. સંભવિત શબ્દો: وَتَقَبَّلْ مِنَّا (અને અમારી પાસેથી સ્વીકારો). મંજૂરી વગર ઉમેર્યા નથી.",
-        "ur": "“Wataqqabbal min az” سمیت مکمل اصل نیچے موجود ہے۔ اوپر کا عربی متن جزوی ہے اور تصدیق باقی ہے۔ ممکنہ الفاظ: وَتَقَبَّلْ مِنَّا (اور ہم سے قبول فرما)۔ منظوری کے بغیر شامل نہیں کیے۔",
-        "ar": "النص الأصلي الكامل، بما فيه «Wataqqabbal min az»، محفوظ أدناه. النص العربي أعلاه جزئي بانتظار التأكيد. الاحتمال: وَتَقَبَّلْ مِنَّا. لم تُدرج العبارة دون موافقة.",
-        "hi": "“Wataqqabbal min az” सहित पूरा मूल पाठ नीचे है। ऊपर अरबी पाठ आंशिक है और पुष्टि बाकी है। संभावित शब्द: وَتَقَبَّلْ مِنَّا (और हमसे क़बूल कर)। मंज़ूरी के बिना नहीं जोड़े हैं।"
+        "en": "Full recitation confirmed by you, including وَتَقَبَّلْ مِنَّا. Original submission retained separately.",
+        "gu": "وَتَقَبَّلْ مِنَّا સહિત સંપૂર્ણ દુઆની તમે ખાતરી આપી છે. મૂળ લખાણ અલગ સાચવ્યું છે.",
+        "ur": "وَتَقَبَّلْ مِنَّا سمیت مکمل دعا کی آپ نے تصدیق کی ہے۔ اصل متن الگ محفوظ ہے۔",
+        "ar": "أكدتم النص الكامل، بما فيه وَتَقَبَّلْ مِنَّا. وحُفظ النص الأصلي منفصلًا.",
+        "hi": "وَتَقَبَّلْ مِنَّا सहित पूरे पाठ की आपने पुष्टि की है। मूल पाठ अलग सुरक्षित है।"
       },
       "sourceStatus": "transcribed-from-user",
       "category": "other",
@@ -1380,11 +1384,13 @@
         "preservation": "verbatim"
       },
       "editorialReview": {
-        "status": "approval-needed",
+        "status": "user-approved",
         "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
-        "unresolved": "Wataqqabbal min az",
         "proposedArabic": "وَتَقَبَّلْ مِنَّا",
-        "proposalApproved": false
+        "proposalApproved": true,
+        "approvalNote": "Wording confirmed by user in Nilofer wording review; original submission retained. Confirmation is not independent source authentication.",
+        "approvedArabic": "اللَّهُمَّ لَكَ صُمْنَا وَبِكَ آمَنَّا وَعَلَى رِزْقِكَ أَفْطَرْنَا وَتَقَبَّلْ مِنَّا",
+        "resolvedFrom": "Wataqqabbal min az"
       }
     },
     {
@@ -1433,11 +1439,11 @@
         }
       ],
       "transcriptionNote": {
-        "en": "Your exact ending “in shā'-Allāh wa taala” is retained below. The displayed Arabic is a provisional reading (إِنْ شَاءَ اللَّهُ تَعَالَى); the supplied wa has not been resolved. Please confirm whether it belongs in the recited wording.",
-        "gu": "આપેલા અંતિમ શબ્દો “in shā'-Allāh wa taala” નીચે સાચવ્યા છે. ઉપરનું અરબી અત્યારે સંભવિત વાંચન છે (إِنْ شَاءَ اللَّهُ تَعَالَى). આપેલા wa ની ખાતરી બાકી છે.",
-        "ur": "اصل آخری الفاظ “in shā'-Allāh wa taala” نیچے محفوظ ہیں۔ اوپر عربی عارضی قراءت ہے (إِنْ شَاءَ اللَّهُ تَعَالَى)۔ دیے گئے wa کی تصدیق باقی ہے۔",
-        "ar": "الخاتمة الأصلية «in shā'-Allāh wa taala» محفوظة أدناه. العربية المعروضة قراءة مؤقتة (إِنْ شَاءَ اللَّهُ تَعَالَى)، ولم يُحسم لفظ الواو.",
-        "hi": "मूल अंतिम शब्द “in shā'-Allāh wa taala” नीचे सुरक्षित हैं। ऊपर अरबी अस्थायी पाठ है (إِنْ شَاءَ اللَّهُ تَعَالَى)। दिए गए wa की पुष्टि बाकी है।"
+        "en": "Ending إِنْ شَاءَ اللَّهُ تَعَالَى confirmed by you. Original submission retained separately.",
+        "gu": "અંતિમ શબ્દો إِنْ شَاءَ اللَّهُ تَعَالَى ની તમે ખાતરી આપી છે. મૂળ લખાણ અલગ સાચવ્યું છે.",
+        "ur": "آخری الفاظ إِنْ شَاءَ اللَّهُ تَعَالَى کی آپ نے تصدیق کی ہے۔ اصل متن الگ محفوظ ہے۔",
+        "ar": "أكدتم الخاتمة إِنْ شَاءَ اللَّهُ تَعَالَى. وحُفظ النص الأصلي منفصلًا.",
+        "hi": "अंतिम शब्द إِنْ شَاءَ اللَّهُ تَعَالَى की आपने पुष्टि की है। मूल पाठ अलग सुरक्षित है।"
       },
       "sourceStatus": "transcribed-from-user",
       "category": "other",
@@ -1456,11 +1462,13 @@
         "preservation": "verbatim"
       },
       "editorialReview": {
-        "status": "approval-needed",
+        "status": "user-approved",
         "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
-        "unresolved": "in shā'-Allāh wa taala",
         "proposedArabic": "إِنْ شَاءَ اللَّهُ تَعَالَى",
-        "proposalApproved": false
+        "proposalApproved": true,
+        "approvalNote": "Wording confirmed by user in Nilofer wording review; original submission retained. Confirmation is not independent source authentication.",
+        "approvedArabic": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ تَعَالَى",
+        "resolvedFrom": "in shā'-Allāh wa taala"
       }
     },
     {
@@ -1547,7 +1555,24 @@
       "editorialReview": {
         "status": "approval-needed",
         "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
-        "unresolved": "asalokal min; wazuzobika; waastaizubika (provisional Arabic readings)"
+        "unresolved": "asalokal min; wazuzobika; waastaizubika (provisional Arabic readings)",
+        "reviewClarification": {
+          "summary": "No substantive contradiction identified. Pending confirmation concerns phonetic transcription only.",
+          "readings": [
+            {
+              "supplied": "asalokal min kulli khayrin",
+              "arabic": "أَسْأَلُكَ مِنْ كُلِّ خَيْرٍ"
+            },
+            {
+              "supplied": "wazuzobika min kulli shariin",
+              "arabic": "وَأَعُوذُ بِكَ مِنْ كُلِّ شَرٍّ"
+            },
+            {
+              "supplied": "waastaizubika",
+              "arabic": "وَأَسْتَعِيذُ بِكَ"
+            }
+          ]
+        }
       }
     },
     {
@@ -1606,11 +1631,11 @@
         }
       ],
       "transcriptionNote": {
-        "en": "Personal routine: perform sajda after salah except Asr. Placed after the raised-hands dua as a provisional sequence. Arabic reconstructed from the supplied transliteration. The closing blessing, especially 'kama anta ahluhu wa hum bika ahluhu', is not independently verified; the plural pronouns are retained as supplied. The meaning of this section is tentative. No additional words have been inserted to resolve the plural reference. This is not a claim of a universal prescribed practice.",
-        "gu": "વ્યક્તિગત રીત: અસ્ર સિવાય નમાઝ પછી સજદો કરો. હાલ હાથ ઊંચા કરીને પઢાતી દુઆ પછી આ દુઆ રાખી છે. અરબી લખાણ આપેલા ઉચ્ચાર પરથી તૈયાર કર્યું છે. ખાસ કરીને અંતિમ સલવાતના શબ્દો અને તેનો અર્થ તપાસવાના બાકી છે. બહુવચન આપ્યા પ્રમાણે રાખ્યું છે. આ સર્વ માટે નક્કી કરેલો નિયમ નથી.",
-        "ur": "ذاتی معمول: عصر کے سوا نماز کے بعد سجدہ کریں۔ فی الحال اسے ہاتھ اٹھا کر پڑھی جانے والی دعا کے بعد رکھا ہے۔ عربی متن دیے گئے تلفظ سے تیار کیا ہے۔ آخری صلوات، خصوصاً مذکورہ فقرے کے الفاظ اور معنی کی تصدیق باقی ہے۔ جمع کے صیغے برقرار رکھے ہیں۔ یہ عمومی شرعی حکم کا دعویٰ نہیں۔",
-        "ar": "عادة شخصية: السجود بعد الصلاة إلا العصر. وُضع هذا الدعاء مؤقتًا بعد دعاء رفع اليدين. أُعيدت كتابة النص من النقل الصوتي؛ لم تُتحقق خاتمة الصلاة على النبي ولا دلالة الضمائر على وجه مستقل، ومعناها تقريبي. حُفظت ضمائر الجمع كما نُقلت، ولا يُقصد تقرير حكم عام.",
-        "hi": "व्यक्तिगत तरीका: अस्र के सिवा नमाज़ के बाद सज्दा करें। फ़िलहाल इसे हाथ उठाकर पढ़ी जाने वाली दुआ के बाद रखा है। अरबी पाठ दिए गए उच्चारण से बनाया गया है। अंतिम सलवात के शब्दों और अर्थ की पुष्टि बाकी है। बहुवचन वैसे ही रखा है। यह सार्वभौमिक धार्मिक नियम का दावा नहीं।"
+        "en": "Wording confirmed by you. Personal routine: perform sajda after salah except Asr. Provisionally placed after the raised-hands dua. The closing meaning remains interpretive because the plural referent is not explicit in the supplied wording. No additional words inserted; no universal prescription or independent source authentication claimed.",
+        "gu": "શબ્દોની તમે ખાતરી આપી છે. વ્યક્તિગત રીત: અસ્ર સિવાય નમાઝ પછી સજદો કરો. હાલ હાથ ઊંચા કરીને પઢાતી દુઆ પછી રાખી છે. અંતિમ ભાગનો અર્થ અર્થઘટનરૂપ છે કારણ કે બહુવચન કોના માટે છે તે સ્પષ્ટ નથી. કોઈ શબ્દ ઉમેર્યો નથી.",
+        "ur": "الفاظ کی آپ نے تصدیق کی ہے۔ ذاتی معمول: عصر کے سوا نماز کے بعد سجدہ کریں۔ فی الحال ہاتھ اٹھا کر پڑھی جانے والی دعا کے بعد رکھا ہے۔ آخری حصے کا معنی تفسیری ہے کیونکہ جمع کا مرجع واضح نہیں۔ کوئی لفظ شامل نہیں کیا گیا۔",
+        "ar": "أكدتم الألفاظ. العادة الشخصية: السجود بعد الصلاة إلا العصر، ووُضع مؤقتًا بعد دعاء رفع اليدين. معنى الخاتمة تفسيري لأن مرجع الجمع غير مصرح به. لم تُضف ألفاظ.",
+        "hi": "शब्दों की आपने पुष्टि की है। व्यक्तिगत तरीका: अस्र के सिवा नमाज़ के बाद सज्दा करें। फ़िलहाल हाथ उठाकर पढ़ी जाने वाली दुआ के बाद रखा है। अंतिम भाग का अर्थ व्याख्यात्मक है क्योंकि बहुवचन का संदर्भ स्पष्ट नहीं। कोई शब्द नहीं जोड़ा गया।"
       },
       "localized": {
         "gu": {
@@ -1636,9 +1661,12 @@
         "preservation": "verbatim"
       },
       "editorialReview": {
-        "status": "approval-needed",
+        "status": "user-approved",
         "method": "Compared supplied transliteration clause by clause; Arabic transcription provisional; original retained without omissions.",
-        "unresolved": "kama anta ahlahu wa hum Bika ahalahu; plural reference and vocalization"
+        "proposalApproved": true,
+        "approvalNote": "Wording confirmed by user in Nilofer wording review; original submission retained. Confirmation is not independent source authentication.",
+        "approvedArabic": "سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ.\nاللَّهُمَّ يَا مُعِزَّ كُلِّ ذَلِيلٍ، صَلِّ عَلَى مُحَمَّدٍ كَمَا أَنْتَ أَهْلُهُ وَهُمْ بِكَ أَهْلُهُ، صَلَوَاتُكَ عَلَيْهِمْ أَجْمَعِينَ.",
+        "resolvedFrom": "kama anta ahlahu wa hum Bika ahalahu; plural reference and vocalization"
       }
     }
   ],
@@ -1676,7 +1704,11 @@
         "text": "Allahumma, laka sumnaa, wabika aamanna,  wa 'ala rizqika aftarnaa\n\nWataqqabbal min az\nDhahaba al-ẓama'u  wa-btallati al-'urūq  wa thabata al-ajru  in shā'-Allāh wa taala",
         "script": "latin",
         "preservation": "verbatim"
-      }
+      },
+      "approvedSequence": [
+        "other-iftar-fasting",
+        "other-iftar-thirst-gone"
+      ]
     },
     {
       "id": "after-salah",
